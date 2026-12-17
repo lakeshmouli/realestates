@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,7 +9,7 @@
        1. Replace "https://yourdomain.com" below with your live domain.
        2. Replace og:image / twitter:image / JSON-LD image with your real banner URL (1200x630px recommended).
        3. Update or remove the 3 sample property cards inside #properties before publishing.
-       4. For faster production load times, consider compiling Tailwind CSS instead of using the Play CDN.
+       4. Optional: delete the 3 Google Fonts <link> tags below for zero external network requests.
   ========================================================== -->
 
   <title>Niyansh Real Estates | Verified Plots &amp; Properties in Rajahmundry</title>
@@ -37,28 +37,10 @@
   <meta name="twitter:description" content="Explore residential plots, villas, and commercial properties in Diwancheruvu, Rajanagaram, and Rajahmundry." />
   <meta name="twitter:image" content="https://yourdomain.com/og-preview.jpg" />
 
-  <!-- Fonts via preconnect (faster than CSS @import) -->
+  <!-- Optional Google Fonts (display=swap shows system fallbacks immediately; remove for zero external calls) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Icons -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-  <!-- Tailwind CSS (Play CDN — ideal for quick deployment & drafts) -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            serif: ['"Playfair Display"', 'serif'],
-          },
-        },
-      },
-    };
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Local SEO Schema -->
   <script type="application/ld+json">
@@ -101,66 +83,1670 @@
     }
   }
   </script>
+
+  <!-- Lightweight Inline Styles (Zero Tailwind / Font Awesome / JS CDN) -->
+  <style>
+    :root {
+      --bg-950: #020617;
+      --bg-900: #0f172a;
+      --bg-800: #1e293b;
+      --border: #1e293b;
+      --border-soft: #334155;
+      --text-white: #ffffff;
+      --text-100: #f1f5f9;
+      --text-200: #e2e8f0;
+      --text-300: #cbd5e1;
+      --text-400: #94a3b8;
+      --text-500: #7c8ba1;
+      --amber: #f59e0b;
+      --amber-light: #fbbf24;
+      --amber-soft: rgba(245, 158, 11, 0.12);
+      --amber-border: rgba(245, 158, 11, 0.35);
+      --emerald: #10b981;
+      --emerald-light: #34d399;
+      --emerald-soft: rgba(16, 185, 129, 0.12);
+      --emerald-border: rgba(16, 185, 129, 0.35);
+      --rose: #fb7185;
+      --font-sans: "Plus Jakarta Sans", "Noto Sans Telugu", "Nirmala UI", "Gautami", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --font-serif: "Playfair Display", "Noto Sans Telugu", "Nirmala UI", "Gautami", Georgia, "Times New Roman", serif;
+      --header-h: 5rem;
+      --radius-md: 0.75rem;
+      --radius-lg: 1rem;
+      --radius-xl: 1.5rem;
+    }
+
+    /* Telugu Script Typography Tuning (zero external Telugu font CDN needed) */
+    html[lang="te"] body {
+      font-family: "Noto Sans Telugu", "Nirmala UI", "Gautami", "Kohinoor Telugu", system-ui, sans-serif;
+      line-height: 1.7;
+    }
+
+    html[lang="te"] .hero-title,
+    html[lang="te"] .section-title,
+    html[lang="te"] .stat-value,
+    html[lang="te"] .brand-name {
+      font-family: "Noto Sans Telugu", "Nirmala UI", "Gautami", "Kohinoor Telugu", system-ui, sans-serif;
+      letter-spacing: 0;
+      line-height: 1.32;
+    }
+
+    html[lang="te"] .eyebrow,
+    html[lang="te"] .brand-sub {
+      text-transform: none;
+      letter-spacing: 0.01em;
+    }
+
+    html[lang="te"] .brand-sub {
+      font-size: 0.68rem;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-950);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg-950);
+      color: var(--text-100);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background-color: var(--amber);
+      color: var(--bg-950);
+    }
+
+    h1, h2, h3, h4, p, ul, dl, dd {
+      margin: 0;
+    }
+
+    ul {
+      padding: 0;
+      list-style: none;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button, input, select {
+      font: inherit;
+    }
+
+    section[id] {
+      scroll-margin-top: var(--header-h);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 80rem;
+      margin-inline: auto;
+      padding-inline: 1rem;
+    }
+
+    /* Inline SVG Icons */
+    .icon {
+      width: 1em;
+      height: 1em;
+      flex-shrink: 0;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      vertical-align: middle;
+    }
+
+    .icon-fill {
+      fill: currentColor;
+      stroke: none;
+    }
+
+    .icon-sm { width: 0.95rem; height: 0.95rem; }
+    .icon-md { width: 1.15rem; height: 1.15rem; }
+    .icon-lg { width: 1.5rem; height: 1.5rem; }
+    .icon-xl { width: 2.25rem; height: 2.25rem; }
+
+    /* Accessibility Skip Link */
+    .skip-link {
+      position: fixed;
+      top: -100%;
+      left: 1rem;
+      z-index: 100;
+      padding: 0.6rem 1rem;
+      background: var(--amber);
+      color: var(--bg-950);
+      font-weight: 700;
+      font-size: 0.875rem;
+      border-radius: 0.5rem;
+    }
+
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--amber-light);
+      outline-offset: 2px;
+    }
+
+    /* Shared Text & Buttons */
+    .eyebrow {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--amber-light);
+      margin-bottom: 0.6rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.85rem, 3.2vw, 2.35rem);
+      font-weight: 700;
+      color: var(--text-white);
+      line-height: 1.2;
+      margin-bottom: 0.85rem;
+    }
+
+    .section-lead {
+      color: var(--text-400);
+      font-size: 0.95rem;
+      line-height: 1.65;
+    }
+
+    .section-header-center {
+      text-align: center;
+      max-width: 44rem;
+      margin-inline: auto;
+      margin-bottom: 3rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      font-weight: 700;
+      border-radius: var(--radius-md);
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-amber {
+      background-color: var(--amber);
+      color: var(--bg-950);
+      box-shadow: 0 10px 24px -6px rgba(245, 158, 11, 0.28);
+    }
+
+    .btn-amber:hover {
+      background-color: var(--amber-light);
+    }
+
+    .btn-dark {
+      background-color: var(--bg-900);
+      color: var(--text-white);
+      border-color: var(--border-soft);
+    }
+
+    .btn-dark:hover {
+      background-color: var(--bg-800);
+      border-color: var(--amber-border);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--text-200);
+      border-color: var(--border-soft);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--amber-light);
+      color: var(--amber-light);
+    }
+
+    .btn-emerald {
+      background-color: var(--emerald);
+      color: var(--bg-950);
+    }
+
+    .btn-emerald:hover {
+      background-color: var(--emerald-light);
+    }
+
+    .btn-pill {
+      border-radius: 9999px;
+      padding: 0.52rem 1.05rem;
+      font-size: 0.83rem;
+    }
+
+    .btn-lg {
+      padding: 0.95rem 1.75rem;
+      font-size: 0.95rem;
+    }
+
+    .btn-sm {
+      padding: 0.58rem 0.95rem;
+      font-size: 0.78rem;
+    }
+
+    /* Header */
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 50;
+      background-color: rgba(2, 6, 23, 0.92);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      height: var(--header-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 2.35rem;
+      height: 2.35rem;
+      border-radius: 0.55rem;
+      background-color: var(--amber);
+      color: var(--bg-950);
+      font-weight: 800;
+      font-size: 1.2rem;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.25);
+    }
+
+    .brand-name {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      color: var(--text-white);
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.58rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--amber-light);
+      margin-top: 0.1rem;
+    }
+
+    .nav-desktop {
+      display: none;
+      align-items: center;
+      gap: 1.15rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-300);
+      white-space: nowrap;
+    }
+
+    .nav-desktop a:hover {
+      color: var(--amber-light);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-shrink: 0;
+    }
+
+    /* Language Toggle Pill */
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.2rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border-soft);
+      background-color: var(--bg-900);
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--text-400);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.34rem 0.58rem;
+      border-radius: 9999px;
+      cursor: pointer;
+      line-height: 1;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .lang-btn:hover {
+      color: var(--text-white);
+    }
+
+    .lang-btn.is-active {
+      background-color: var(--amber);
+      color: var(--bg-950);
+    }
+
+    .header-phone,
+    .header-wa {
+      display: none;
+    }
+
+    .menu-toggle {
+      width: 2.35rem;
+      height: 2.35rem;
+      border-radius: 0.55rem;
+      border: 1px solid var(--border-soft);
+      background-color: var(--bg-900);
+      color: var(--text-200);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .menu-toggle:hover {
+      border-color: var(--amber-light);
+      color: var(--amber-light);
+    }
+
+    .mobile-menu {
+      background-color: rgba(2, 6, 23, 0.98);
+      border-top: 1px solid var(--border);
+      padding: 1.25rem 1.5rem 1.5rem;
+    }
+
+    .mobile-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-200);
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-nav a {
+      padding: 0.48rem 0;
+    }
+
+    .mobile-nav a:hover {
+      color: var(--amber-light);
+    }
+
+    .mobile-ctas {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      padding-top: 1rem;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 8.25rem 0 5rem;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .hero-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 75% 55% at 50% 0%, rgba(245, 158, 11, 0.14), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 1rem;
+      border-radius: 9999px;
+      border: 1px solid var(--amber-border);
+      background-color: var(--amber-soft);
+      color: var(--amber-light);
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.15rem, 5.2vw, 4.35rem);
+      font-weight: 700;
+      color: var(--text-white);
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      max-width: 56rem;
+      margin: 0 auto 1.4rem;
+    }
+
+    .accent {
+      color: var(--amber-light);
+    }
+
+    .hero-copy {
+      font-size: clamp(0.98rem, 1.75vw, 1.18rem);
+      color: var(--text-400);
+      max-width: 44rem;
+      margin: 0 auto 2.35rem;
+      line-height: 1.7;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: center;
+      gap: 0.9rem;
+      max-width: 28rem;
+      margin-inline: auto;
+    }
+
+    .hero-phone-note {
+      margin-top: 1.6rem;
+      font-size: 0.875rem;
+      color: var(--text-400);
+    }
+
+    .hero-phone-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--amber-light);
+      font-weight: 600;
+      margin-left: 0.25rem;
+    }
+
+    .hero-phone-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Sections */
+    .band-muted {
+      background-color: rgba(15, 23, 42, 0.45);
+      border-block: 1px solid var(--border);
+      padding-block: 5rem;
+    }
+
+    .band-standard {
+      padding-block: 5.5rem;
+    }
+
+    .band-contact {
+      background-color: rgba(15, 23, 42, 0.82);
+      border-top: 1px solid var(--border);
+      padding-block: 5rem;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      gap: 2.75rem;
+      align-items: center;
+    }
+
+    .about-body {
+      color: var(--text-300);
+      margin-bottom: 1rem;
+      line-height: 1.72;
+    }
+
+    .about-body-muted {
+      color: var(--text-400);
+      margin-bottom: 1.5rem;
+      line-height: 1.72;
+    }
+
+    .check-grid {
+      display: grid;
+      gap: 0.75rem;
+      font-size: 0.875rem;
+      color: var(--text-200);
+    }
+
+    .check-grid li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+    }
+
+    .check-grid .icon {
+      margin-top: 0.2rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .stat-card {
+      padding: 1.35rem;
+      border-radius: var(--radius-lg);
+      background-color: var(--bg-950);
+      border: 1px solid var(--border);
+    }
+
+    .stat-value {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--amber-light);
+      line-height: 1.15;
+    }
+
+    .stat-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-top: 0.4rem;
+    }
+
+    .stat-sub {
+      font-size: 0.75rem;
+      color: var(--text-400);
+      margin-top: 0.25rem;
+    }
+
+    .stat-icon {
+      color: var(--amber-light);
+      margin-bottom: 0.65rem;
+    }
+
+    /* Featured Properties */
+    .properties-top {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .properties-intro {
+      max-width: 42rem;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-btn {
+      padding: 0.5rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: 9999px;
+      border: 1px solid var(--border-soft);
+      background-color: var(--bg-900);
+      color: var(--text-300);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--amber-light);
+      color: var(--text-white);
+    }
+
+    .filter-btn.is-active {
+      background-color: var(--amber);
+      border-color: var(--amber);
+      color: var(--bg-950);
+    }
+
+    .property-grid {
+      display: grid;
+      gap: 1.65rem;
+    }
+
+    .property-card {
+      border-radius: var(--radius-lg);
+      background-color: rgba(15, 23, 42, 0.72);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .property-card:hover {
+      border-color: var(--amber-border);
+      transform: translateY(-2px);
+    }
+
+    .property-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 55%, rgba(120, 53, 15, 0.45) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 1.5rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .property-media img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .media-placeholder-icon {
+      color: rgba(251, 191, 36, 0.78);
+    }
+
+    .media-placeholder-text {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-400);
+    }
+
+    .tag-type,
+    .tag-sample {
+      position: absolute;
+      top: 0.75rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 9999px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      z-index: 1;
+    }
+
+    .tag-type {
+      left: 0.75rem;
+      background-color: var(--amber);
+      color: var(--bg-950);
+    }
+
+    .tag-sample {
+      right: 0.75rem;
+      background-color: rgba(2, 6, 23, 0.88);
+      border: 1px solid var(--border-soft);
+      color: var(--text-300);
+      font-weight: 500;
+    }
+
+    .property-body {
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .property-loc {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--amber-light);
+      margin-bottom: 0.4rem;
+    }
+
+    .property-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-bottom: 0.5rem;
+      line-height: 1.38;
+    }
+
+    .property-desc {
+      font-size: 0.81rem;
+      color: var(--text-400);
+      margin-bottom: 1.15rem;
+      line-height: 1.6;
+    }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.8rem 0.75rem;
+      padding-block: 0.95rem;
+      margin-bottom: 1.15rem;
+      border-block: 1px solid var(--border);
+      font-size: 0.76rem;
+    }
+
+    .spec-grid dt {
+      color: var(--text-500);
+    }
+
+    .spec-grid dd {
+      color: var(--text-200);
+      font-weight: 600;
+      margin-top: 0.15rem;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .property-footer {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .price-label {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--text-400);
+    }
+
+    .price-value {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-white);
+    }
+
+    .placeholder-note {
+      margin-top: 1.65rem;
+      text-align: center;
+      font-size: 0.76rem;
+      color: var(--text-500);
+    }
+
+    /* Land Area Converter */
+    .converter-shell {
+      max-width: 62rem;
+      margin-inline: auto;
+      background-color: var(--bg-950);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 1.5rem;
+      box-shadow: 0 24px 48px -22px rgba(0, 0, 0, 0.72);
+    }
+
+    .conv-controls {
+      display: grid;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .conv-presets {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .conv-preset-label {
+      font-size: 0.74rem;
+      color: var(--text-500);
+      margin-right: 0.25rem;
+      font-weight: 600;
+    }
+
+    .preset-chip {
+      padding: 0.34rem 0.72rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      border-radius: 9999px;
+      border: 1px solid var(--border-soft);
+      background-color: var(--bg-900);
+      color: var(--text-300);
+      cursor: pointer;
+      transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .preset-chip:hover {
+      border-color: var(--amber-light);
+      color: var(--amber-light);
+      background-color: var(--amber-soft);
+    }
+
+    .conv-results {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .unit-tile {
+      padding: 1rem 1.05rem;
+      border-radius: var(--radius-lg);
+      background-color: var(--bg-900);
+      border: 1px solid var(--border);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .unit-tile.is-source {
+      border-color: var(--amber-border);
+      background-color: var(--amber-soft);
+    }
+
+    .unit-name {
+      display: block;
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: var(--text-400);
+      margin-bottom: 0.35rem;
+    }
+
+    .unit-tile.is-source .unit-name {
+      color: var(--amber-light);
+    }
+
+    .unit-val {
+      display: block;
+      font-size: clamp(1.18rem, 2.4vw, 1.5rem);
+      font-weight: 800;
+      color: var(--text-white);
+      font-variant-numeric: tabular-nums;
+      word-break: break-word;
+      line-height: 1.2;
+    }
+
+    .conv-estimator {
+      padding: 1.15rem;
+      border-radius: var(--radius-lg);
+      background-color: rgba(15, 23, 42, 0.7);
+      border: 1px solid var(--border);
+      display: grid;
+      gap: 1rem;
+      align-items: end;
+      margin-bottom: 1.25rem;
+    }
+
+    .price-out-box {
+      padding: 0.72rem 1rem;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-950);
+      border: 1px solid var(--border-soft);
+      min-height: 3.1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .price-out-label {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--text-400);
+    }
+
+    .price-out-main {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--amber-light);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.3;
+    }
+
+    .price-out-sub {
+      font-size: 0.72rem;
+      color: var(--text-400);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .conv-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .conv-formulas {
+      font-size: 0.74rem;
+      color: var(--text-400);
+      line-height: 1.65;
+    }
+
+    .conv-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    /* Locations Grid */
+    .locations-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .hub-card {
+      padding: 1.35rem 0.9rem;
+      border-radius: var(--radius-lg);
+      background-color: var(--bg-900);
+      border: 1px solid var(--border);
+      text-align: center;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .hub-card:hover {
+      border-color: var(--amber-border);
+      transform: translateY(-2px);
+    }
+
+    .hub-card .icon {
+      color: var(--amber-light);
+      margin-bottom: 0.75rem;
+    }
+
+    .hub-card h3 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text-white);
+    }
+
+    .hub-card p {
+      font-size: 0.75rem;
+      color: var(--text-400);
+      margin-top: 0.25rem;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      padding: 1.9rem;
+      border-radius: var(--radius-lg);
+      background-color: rgba(15, 23, 42, 0.62);
+      border: 1px solid var(--border);
+      transition: border-color 0.2s ease;
+    }
+
+    .service-card:hover {
+      border-color: var(--amber-border);
+    }
+
+    .service-icon-box {
+      width: 3rem;
+      height: 3rem;
+      border-radius: var(--radius-md);
+      background-color: var(--amber-soft);
+      color: var(--amber-light);
+      display: grid;
+      place-items: center;
+      margin-bottom: 1.35rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-bottom: 0.65rem;
+    }
+
+    .service-card p {
+      font-size: 0.875rem;
+      color: var(--text-400);
+      line-height: 1.65;
+    }
+
+    /* Contact & Lead Form */
+    .contact-grid {
+      display: grid;
+      gap: 2.75rem;
+      align-items: start;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 1.5rem;
+      margin-top: 2rem;
+      font-size: 0.875rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .contact-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 0.6rem;
+      background-color: var(--amber-soft);
+      color: var(--amber-light);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-item h3 {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-item p {
+      color: var(--text-300);
+      line-height: 1.6;
+    }
+
+    .phone-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 0.5rem;
+    }
+
+    .phone-row a:hover {
+      color: var(--amber-light);
+    }
+
+    .map-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-top: 0.45rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--amber-light);
+    }
+
+    .map-link:hover {
+      text-decoration: underline;
+    }
+
+    .map-frame {
+      margin-top: 2rem;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 16 / 9;
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .form-card {
+      background-color: var(--bg-950);
+      padding: 1.75rem;
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.7);
+    }
+
+    .form-card h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-bottom: 0.3rem;
+    }
+
+    .form-subtitle {
+      font-size: 0.78rem;
+      color: var(--text-400);
+      margin-bottom: 1.5rem;
+    }
+
+    .lead-form {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .form-row {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-300);
+      margin-bottom: 0.4rem;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      background-color: var(--bg-900);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 0.78rem 0.95rem;
+      font-size: 1rem;
+      color: var(--text-white);
+      transition: border-color 0.2s ease;
+    }
+
+    .field select {
+      appearance: none;
+      -webkit-appearance: none;
+      padding-right: 2.25rem;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 0.75rem center;
+      background-size: 1rem;
+    }
+
+    .field input::placeholder {
+      color: var(--text-500);
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: none;
+      border-color: var(--amber-light);
+    }
+
+    .field input[aria-invalid="true"] {
+      border-color: var(--rose);
+    }
+
+    .field-error {
+      font-size: 0.75rem;
+      color: var(--rose);
+      margin-top: 0.35rem;
+    }
+
+    .form-submit {
+      width: 100%;
+      padding: 0.95rem 1.25rem;
+      font-size: 0.92rem;
+    }
+
+    .form-success {
+      margin-top: 1.25rem;
+      padding: 1rem;
+      border-radius: var(--radius-md);
+      background-color: var(--emerald-soft);
+      border: 1px solid var(--emerald-border);
+      color: #a7f3d0;
+      font-size: 0.85rem;
+    }
+
+    .form-success strong {
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .form-success p {
+      font-size: 0.76rem;
+      color: var(--text-300);
+      margin-bottom: 0.75rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 2.5rem 0 5.5rem;
+      background-color: var(--bg-950);
+      border-top: 1px solid var(--bg-900);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      text-align: center;
+      font-size: 0.76rem;
+      color: var(--text-500);
+    }
+
+    .footer-brand {
+      color: var(--text-300);
+      font-weight: 600;
+    }
+
+    .footer-address {
+      margin-top: 0.25rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem 1.25rem;
+      color: var(--text-400);
+    }
+
+    .footer-links a:hover {
+      color: var(--amber-light);
+    }
+
+    .footer-disclaimer {
+      max-width: 58rem;
+      margin: 1.5rem auto 0;
+      font-size: 0.7rem;
+      color: var(--text-500);
+      text-align: center;
+      line-height: 1.65;
+    }
+
+    /* Floating WhatsApp Button */
+    .wa-fab {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 40;
+      width: 3.5rem;
+      height: 3.5rem;
+      border-radius: 9999px;
+      background-color: var(--emerald);
+      color: var(--bg-950);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 12px 26px rgba(2, 44, 34, 0.65);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .wa-fab:hover {
+      background-color: var(--emerald-light);
+      transform: scale(1.06);
+    }
+
+    .wa-fab .icon {
+      width: 1.85rem;
+      height: 1.85rem;
+    }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 640px) {
+      .container {
+        padding-inline: 1.5rem;
+      }
+
+      .brand-mark {
+        width: 2.5rem;
+        height: 2.5rem;
+        font-size: 1.25rem;
+      }
+
+      .brand-name {
+        font-size: 1.125rem;
+      }
+
+      .brand-sub {
+        font-size: 0.625rem;
+      }
+
+      .header-phone {
+        display: inline-flex;
+      }
+
+      .mobile-ctas {
+        flex-direction: row;
+      }
+
+      .mobile-ctas .btn {
+        flex: 1;
+      }
+
+      .hero-ctas {
+        flex-direction: row;
+        max-width: none;
+      }
+
+      .check-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .converter-shell {
+        padding: 2rem;
+      }
+
+      .conv-controls {
+        grid-template-columns: 1.4fr 1fr;
+      }
+
+      .conv-results {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .conv-estimator {
+        grid-template-columns: 1fr 0.85fr 1.2fr;
+      }
+
+      .form-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .form-card {
+        padding: 2rem;
+      }
+
+      .field input,
+      .field select {
+        font-size: 0.9rem;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .header-wa {
+        display: inline-flex;
+      }
+
+      .hero {
+        padding: 10.75rem 0 7.5rem;
+      }
+
+      .properties-top {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+
+      .property-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .conv-results {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+
+      .conv-footer {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .locations-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .site-footer {
+        padding-bottom: 2.5rem;
+      }
+
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .nav-desktop {
+        display: flex;
+      }
+
+      .header-phone {
+        display: none;
+      }
+
+      .menu-toggle,
+      .mobile-menu {
+        display: none !important;
+      }
+
+      .about-grid {
+        grid-template-columns: 7fr 5fr;
+      }
+
+      .property-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .locations-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+
+      .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 3.5rem;
+      }
+    }
+
+    @media (min-width: 1240px) {
+      .nav-desktop {
+        gap: 1.5rem;
+      }
+
+      .header-phone {
+        display: inline-flex;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-slate-950">
+<body>
+
+  <!-- Reusable Inline SVG Icon Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+      </symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24">
+        <path fill="currentColor" stroke="none" d="M12.04 2a9.9 9.9 0 0 0-8.58 14.87L2 22l5.28-1.39A9.9 9.9 0 1 0 12.04 2zm0 18.08a8.16 8.16 0 0 1-4.16-1.14l-.3-.18-3.13.82.84-3.05-.2-.31A8.17 8.17 0 1 1 12.04 20.08zm4.48-6.11c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.17.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-1.97-1.22 7.36 7.36 0 0 1-1.36-1.7c-.14-.24-.01-.37.11-.49.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.31 2.74 2.74 0 0 0-.86 2.04c0 1.2.88 2.37 1 2.53.12.16 1.72 2.63 4.18 3.69.58.25 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.67-1.17.2-.57.2-1.06.14-1.17-.06-.1-.23-.16-.47-.28z" />
+      </symbol>
+      <symbol id="i-bars" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16" />
+      </symbol>
+      <symbol id="i-xmark" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </symbol>
+      <symbol id="i-certificate" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="6" />
+        <path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11" />
+        <path d="m9.5 8 1.6 1.6 3.4-3.4" />
+      </symbol>
+      <symbol id="i-check-circle" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="m9 12 2 2 4-4" />
+      </symbol>
+      <symbol id="i-search-location" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7" />
+        <path d="m21 21-4.35-4.35" />
+        <path d="M11 8a2.2 2.2 0 0 0-2.2 2.2c0 1.6 2.2 3.8 2.2 3.8s2.2-2.2 2.2-3.8A2.2 2.2 0 0 0 11 8z" />
+      </symbol>
+      <symbol id="i-handshake" viewBox="0 0 24 24">
+        <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+        <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+        <path d="m21 3 1 11h-2" />
+        <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+        <path d="M3 4h8" />
+      </symbol>
+      <symbol id="i-map-marked" viewBox="0 0 24 24">
+        <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21 3 6" />
+        <line x1="9" y1="3" x2="9" y2="18" />
+        <line x1="15" y1="6" x2="15" y2="21" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" />
+        <circle cx="12" cy="10" r="3" />
+      </symbol>
+      <symbol id="i-ruler" viewBox="0 0 24 24">
+        <path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0Z" />
+        <path d="m14.5 12.5 2-2M11.5 9.5 13.5 7.5M8.5 6.5 10.5 4.5M17.5 15.5 19.5 13.5" />
+      </symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+      </symbol>
+      <symbol id="i-road" viewBox="0 0 24 24">
+        <path d="M4 19 8 5M20 19 16 5M12 5v2M12 11v2M12 17v2" />
+      </symbol>
+      <symbol id="i-house" viewBox="0 0 24 24">
+        <path d="m3 10.5 9-7 9 7" />
+        <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+        <path d="M9 21v-6h6v6" />
+      </symbol>
+      <symbol id="i-building" viewBox="0 0 24 24">
+        <rect x="4" y="2" width="16" height="20" rx="2" />
+        <path d="M9 22v-4h6v4" />
+        <path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01" />
+      </symbol>
+      <symbol id="i-industry" viewBox="0 0 24 24">
+        <path d="M2 20h20" />
+        <path d="M4 20V9l5 3V9l5 3V5h6v15" />
+        <path d="M9 17h1m4 0h1" />
+      </symbol>
+      <symbol id="i-city" viewBox="0 0 24 24">
+        <path d="M3 21h18" />
+        <path d="M5 21V7l4-2v16" />
+        <path d="M9 21V3h6v18" />
+        <path d="M15 21v-8l4-2v10" />
+        <path d="M11 7h2m-2 4h2m-2 4h2" />
+      </symbol>
+      <symbol id="i-bridge" viewBox="0 0 24 24">
+        <path d="M2 15h20" />
+        <path d="M4 15v4m16-4v4" />
+        <path d="M4 15c0-4 3.5-7 8-7s8 3 8 7" />
+        <path d="M9 15V9.5M12 15V8M15 15V9.5" />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        <path d="m9 12 2 2 4-4" />
+      </symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24">
+        <path d="M3 3v18h18" />
+        <path d="m19 9-5 5-4-4-3 3" />
+      </symbol>
+      <symbol id="i-doc-pen" viewBox="0 0 24 24">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+        <polyline points="14 2 14 8 20 8" />
+        <path d="m9 15 2 2 4-4" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <polyline points="12 6 12 12 16 14" />
+      </symbol>
+      <symbol id="i-external" viewBox="0 0 24 24">
+        <path d="M15 3h6v6" />
+        <path d="M10 14 21 3" />
+        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="9" y="9" width="13" height="13" rx="2" />
+        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+      </symbol>
+      <symbol id="i-reset" viewBox="0 0 24 24">
+        <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+        <path d="M3 3v5h5" />
+      </symbol>
+    </defs>
+  </svg>
 
   <!-- Skip Link for Keyboard Accessibility -->
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:bg-amber-500 focus:text-slate-950 focus:font-bold focus:rounded-lg">
-    Skip to main content
-  </a>
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to main content</a>
 
   <!-- Header / Navigation -->
-  <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
-      <!-- Brand -->
-      <a href="#top" class="flex items-center space-x-3 shrink-0" aria-label="Niyansh Real Estates Home">
-        <div class="w-10 h-10 rounded-lg bg-amber-500 flex items-center justify-center font-extrabold text-slate-950 text-xl shadow-lg shadow-amber-500/20">
-          N
-        </div>
-        <div>
-          <span class="text-lg sm:text-xl font-bold tracking-tight text-white block leading-tight">NIYANSH</span>
-          <span class="text-[10px] tracking-widest text-amber-400 uppercase font-semibold block">Real Estates &bull; Rajahmundry</span>
-        </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Niyansh Real Estates Home" data-i18n-aria="a11y.home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>
+          <span class="brand-name" data-i18n="brand.name">NIYANSH</span>
+          <span class="brand-sub" data-i18n="brand.sub">Real Estates &bull; Rajahmundry</span>
+        </span>
       </a>
 
-      <!-- Desktop Navigation -->
-      <nav aria-label="Primary" class="hidden lg:flex items-center space-x-7 text-sm font-medium text-slate-300">
-        <a href="#about" class="hover:text-amber-400 transition">About Us</a>
-        <a href="#properties" class="hover:text-amber-400 transition">Featured Plots</a>
-        <a href="#locations" class="hover:text-amber-400 transition">Locations</a>
-        <a href="#services" class="hover:text-amber-400 transition">Services</a>
-        <a href="#contact" class="hover:text-amber-400 transition">Contact</a>
+      <nav aria-label="Primary" class="nav-desktop">
+        <a href="#about" data-i18n="nav.about">About Us</a>
+        <a href="#properties" data-i18n="nav.properties">Featured Plots</a>
+        <a href="#converter" data-i18n="nav.converter">Converter</a>
+        <a href="#locations" data-i18n="nav.locations">Locations</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
 
-      <!-- Actions + Mobile Toggle -->
-      <div class="flex items-center space-x-2 sm:space-x-3">
-        <a href="tel:+917013795769" class="hidden sm:inline-flex items-center px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-200 border border-slate-700 rounded-full hover:border-amber-400 hover:text-amber-400 transition">
-          <i class="fa-solid fa-phone mr-2 text-amber-400" aria-hidden="true"></i>+91 70137 95769
+      <div class="header-actions">
+        <!-- English / Telugu Toggle (visible on mobile & desktop) -->
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true" aria-label="Switch to English">EN</button>
+          <button type="button" class="lang-btn" data-lang="te" aria-pressed="false" aria-label="తెలుగులోకి మార్చండి">తె</button>
+        </div>
+
+        <a href="tel:+917013795769" class="btn btn-outline btn-pill header-phone">
+          <svg class="icon icon-sm accent" aria-hidden="true"><use href="#i-phone" /></svg>
+          <span>+91 70137 95769</span>
         </a>
-        <a href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20I%20am%20interested%20in%20properties%20in%20Rajahmundry." target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center px-4 sm:px-5 py-2.5 text-sm font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 rounded-full shadow-lg shadow-amber-500/20 transition">
-          <i class="fa-brands fa-whatsapp text-lg mr-2" aria-hidden="true"></i>Enquire Now
+        <a id="header-wa-link" href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20I%20am%20interested%20in%20properties%20in%20Rajahmundry." target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-pill header-wa">
+          <svg class="icon icon-fill icon-md" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+          <span data-i18n="cta.enquireNow">Enquire Now</span>
         </a>
-        <button id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-10 h-10 rounded-lg border border-slate-700 bg-slate-900 text-slate-200 hover:border-amber-400 hover:text-amber-400 flex items-center justify-center transition">
-          <i id="menu-icon" class="fa-solid fa-bars text-lg" aria-hidden="true"></i>
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-label="Toggle navigation menu" data-i18n-aria="a11y.menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="icon icon-lg" aria-hidden="true"><use id="menu-icon-use" href="#i-bars" /></svg>
         </button>
       </div>
     </div>
 
     <!-- Mobile Navigation Panel -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-slate-950/95 border-t border-slate-800 px-6 py-5 space-y-4">
-      <nav aria-label="Mobile" class="flex flex-col space-y-3 text-sm font-medium text-slate-200">
-        <a href="#about" class="mobile-nav-link py-1.5 hover:text-amber-400 transition">About Us</a>
-        <a href="#properties" class="mobile-nav-link py-1.5 hover:text-amber-400 transition">Featured Plots</a>
-        <a href="#locations" class="mobile-nav-link py-1.5 hover:text-amber-400 transition">Key Locations</a>
-        <a href="#services" class="mobile-nav-link py-1.5 hover:text-amber-400 transition">Services</a>
-        <a href="#contact" class="mobile-nav-link py-1.5 hover:text-amber-400 transition">Contact</a>
+    <div id="mobile-menu" class="mobile-menu hidden">
+      <nav aria-label="Mobile" class="mobile-nav">
+        <a href="#about" class="mobile-nav-link" data-i18n="nav.about">About Us</a>
+        <a href="#properties" class="mobile-nav-link" data-i18n="nav.properties">Featured Plots</a>
+        <a href="#converter" class="mobile-nav-link" data-i18n="nav.converterFull">Area Converter</a>
+        <a href="#locations" class="mobile-nav-link" data-i18n="nav.locationsLong">Key Locations</a>
+        <a href="#services" class="mobile-nav-link" data-i18n="nav.services">Services</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
       </nav>
-      <div class="pt-3 border-t border-slate-800 flex flex-col sm:flex-row gap-3">
-        <a href="tel:+917013795769" class="flex-1 inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-slate-100 border border-slate-700 rounded-xl hover:border-amber-400 transition">
-          <i class="fa-solid fa-phone mr-2 text-amber-400" aria-hidden="true"></i>Call +91 70137 95769
+      <div class="mobile-ctas">
+        <a href="tel:+917013795769" class="btn btn-outline btn-sm" style="padding:0.75rem 1rem;">
+          <svg class="icon icon-sm accent" aria-hidden="true"><use href="#i-phone" /></svg>
+          <span data-i18n="cta.callPrimary">Call +91 70137 95769</span>
         </a>
-        <a href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20I%20am%20interested%20in%20properties%20in%20Rajahmundry." target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center px-4 py-2.5 text-sm font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 rounded-xl transition">
-          <i class="fa-brands fa-whatsapp text-lg mr-2" aria-hidden="true"></i>WhatsApp Us
+        <a id="mobile-wa-link" href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20I%20am%20interested%20in%20properties%20in%20Rajahmundry." target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm" style="padding:0.75rem 1rem;">
+          <svg class="icon icon-fill icon-md" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+          <span data-i18n="cta.whatsappUs">WhatsApp Us</span>
         </a>
       </div>
     </div>
@@ -169,486 +1755,577 @@
   <main id="main-content">
 
     <!-- Hero Section -->
-    <section id="top" class="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden">
-      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-amber-500/10 via-slate-950 to-slate-950 pointer-events-none" aria-hidden="true"></div>
-      <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 text-amber-400 text-xs font-semibold mb-6">
-          <i class="fa-solid fa-certificate" aria-hidden="true"></i>Verified Title &amp; Legal Due Diligence
+    <section id="top" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-certificate" /></svg>
+          <span data-i18n="hero.badge">Verified Title &amp; Legal Due Diligence</span>
         </div>
-        <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white mb-6 font-serif max-w-4xl mx-auto leading-tight">
-          Your Gateway to Prime Real Estate in <span class="text-amber-400">Rajahmundry</span>
+        <h1 class="hero-title">
+          <span data-i18n="hero.titleStart">Your Gateway to Prime Real Estate in </span><span class="accent" data-i18n="hero.titleAccent">Rajahmundry</span>
         </h1>
-        <p class="text-base sm:text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+        <p class="hero-copy" data-i18n="hero.copy">
           From residential open plots and gated villas to commercial and industrial land across East Godavari, Niyansh Real Estates supports every transaction with thorough document checks and guided registration.
         </p>
 
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-xl shadow-xl shadow-amber-500/20 transition text-center">
-            Schedule Site Visit
-          </a>
-          <a href="#properties" class="w-full sm:w-auto px-8 py-4 bg-slate-900 hover:bg-slate-800 text-white font-semibold rounded-xl border border-slate-700 hover:border-amber-500/50 transition text-center">
-            Explore Featured Plots
-          </a>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-amber btn-lg" data-i18n="hero.ctaPrimary">Schedule Site Visit</a>
+          <a href="#properties" class="btn btn-dark btn-lg" data-i18n="hero.ctaSecondary">Explore Featured Plots</a>
         </div>
 
-        <p class="mt-6 text-sm text-slate-400">
-          Prefer talking directly? Call our property desk:
-          <a href="tel:+919640928762" class="text-amber-400 font-semibold hover:underline ml-1">
-            <i class="fa-solid fa-phone text-xs mr-1" aria-hidden="true"></i>+91 96409 28762
+        <p class="hero-phone-note">
+          <span data-i18n="hero.phoneNote">Prefer talking directly? Call our property desk:</span>
+          <a href="tel:+919640928762" class="hero-phone-link">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone" /></svg>
+            <span>+91 96409 28762</span>
           </a>
         </p>
       </div>
     </section>
 
     <!-- About Us Section -->
-    <section id="about" class="scroll-mt-20 py-20 bg-slate-900/40 border-y border-slate-800">
-      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        <div class="lg:col-span-7">
-          <span class="text-xs font-bold tracking-widest uppercase text-amber-400 block mb-3">About Niyansh Real Estates</span>
-          <h2 class="text-3xl md:text-4xl font-bold text-white font-serif mb-5 leading-snug">
-            Local Market Knowledge Backed by Transparent Dealings
-          </h2>
-          <p class="text-slate-300 leading-relaxed mb-4">
+    <section id="about" class="band-muted">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow" data-i18n="about.eyebrow">About Niyansh Real Estates</span>
+          <h2 class="section-title" data-i18n="about.title">Local Market Knowledge Backed by Transparent Dealings</h2>
+          <p class="about-body" data-i18n="about.body1">
             Headquartered in Madhuranagar, Diwancheruvu, Niyansh Real Estates helps homebuyers, investors, and landowners navigate property decisions across Rajahmundry and neighbouring growth corridors in East Godavari.
           </p>
-          <p class="text-slate-400 leading-relaxed mb-6">
+          <p class="about-body-muted" data-i18n="about.body2">
             Whether you are purchasing your first residential plot near NH-16, evaluating a commercial site, or selling an existing property, our team coordinates site inspections, document review support, pricing guidance, and sub-registrar formalities from start to finish.
           </p>
-          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-200">
-            <li class="flex items-center gap-2.5">
-              <i class="fa-solid fa-circle-check text-amber-400 shrink-0" aria-hidden="true"></i>
-              <span>Direct owner-to-buyer clarity</span>
+          <ul class="check-grid">
+            <li>
+              <svg class="icon icon-md accent" aria-hidden="true"><use href="#i-check-circle" /></svg>
+              <span data-i18n="about.check1">Direct owner-to-buyer clarity</span>
             </li>
-            <li class="flex items-center gap-2.5">
-              <i class="fa-solid fa-circle-check text-amber-400 shrink-0" aria-hidden="true"></i>
-              <span>Guided on-site visits across hubs</span>
+            <li>
+              <svg class="icon icon-md accent" aria-hidden="true"><use href="#i-check-circle" /></svg>
+              <span data-i18n="about.check2">Guided on-site visits across hubs</span>
             </li>
-            <li class="flex items-center gap-2.5">
-              <i class="fa-solid fa-circle-check text-amber-400 shrink-0" aria-hidden="true"></i>
-              <span>Document &amp; EC check assistance</span>
+            <li>
+              <svg class="icon icon-md accent" aria-hidden="true"><use href="#i-check-circle" /></svg>
+              <span data-i18n="about.check3">Document &amp; EC check assistance</span>
             </li>
-            <li class="flex items-center gap-2.5">
-              <i class="fa-solid fa-circle-check text-amber-400 shrink-0" aria-hidden="true"></i>
-              <span>End-to-end registration coordination</span>
+            <li>
+              <svg class="icon icon-md accent" aria-hidden="true"><use href="#i-check-circle" /></svg>
+              <span data-i18n="about.check4">End-to-end registration coordination</span>
             </li>
           </ul>
         </div>
 
-        <!-- Highlight Cards (Replace or add custom metrics such as years active / closed deals if desired) -->
-        <div class="lg:col-span-5 grid grid-cols-2 gap-4">
-          <div class="p-6 rounded-2xl bg-slate-950 border border-slate-800">
-            <p class="text-3xl font-bold text-amber-400 font-serif">6</p>
-            <p class="text-sm font-semibold text-white mt-1">Key Growth Hubs</p>
-            <p class="text-xs text-slate-400 mt-1">Across Rajahmundry &amp; East Godavari</p>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <p class="stat-value">6</p>
+            <p class="stat-title" data-i18n="about.stat1Title">Key Growth Hubs</p>
+            <p class="stat-sub" data-i18n="about.stat1Sub">Across Rajahmundry &amp; East Godavari</p>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-950 border border-slate-800">
-            <p class="text-3xl font-bold text-amber-400 font-serif">7 Days</p>
-            <p class="text-sm font-semibold text-white mt-1">Site Visits Open</p>
-            <p class="text-xs text-slate-400 mt-1">10:00 AM &ndash; 8:00 PM daily</p>
+          <div class="stat-card">
+            <p class="stat-value" data-i18n="about.stat2Val">7 Days</p>
+            <p class="stat-title" data-i18n="about.stat2Title">Site Visits Open</p>
+            <p class="stat-sub" data-i18n="about.stat2Sub">10:00 AM &ndash; 8:00 PM daily</p>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-950 border border-slate-800">
-            <i class="fa-solid fa-magnifying-glass-location text-amber-400 text-2xl mb-3" aria-hidden="true"></i>
-            <p class="text-sm font-semibold text-white">Buyer Advisory</p>
-            <p class="text-xs text-slate-400 mt-1">Shortlists matched to budget &amp; purpose</p>
+          <div class="stat-card">
+            <svg class="icon icon-lg stat-icon" aria-hidden="true"><use href="#i-search-location" /></svg>
+            <p class="stat-title" data-i18n="about.stat3Title">Buyer Advisory</p>
+            <p class="stat-sub" data-i18n="about.stat3Sub">Shortlists matched to budget &amp; purpose</p>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-950 border border-slate-800">
-            <i class="fa-solid fa-handshake text-amber-400 text-2xl mb-3" aria-hidden="true"></i>
-            <p class="text-sm font-semibold text-white">Seller Support</p>
-            <p class="text-xs text-slate-400 mt-1">Direct reach to active local buyers</p>
+          <div class="stat-card">
+            <svg class="icon icon-lg stat-icon" aria-hidden="true"><use href="#i-handshake" /></svg>
+            <p class="stat-title" data-i18n="about.stat4Title">Seller Support</p>
+            <p class="stat-sub" data-i18n="about.stat4Sub">Direct reach to active local buyers</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Featured Plots / Properties Section (PLACEHOLDERS) -->
-    <section id="properties" class="scroll-mt-20 py-24 max-w-7xl mx-auto px-6">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-        <div class="max-w-2xl">
-          <span class="text-xs font-bold tracking-widest uppercase text-amber-400 block mb-2">Listings</span>
-          <h2 class="text-3xl md:text-4xl font-bold text-white font-serif mb-3">Featured Properties</h2>
-          <p class="text-slate-400 text-sm sm:text-base">
-            Filter by property type and enquire directly on WhatsApp for survey details, layout plans, and site visit scheduling.
+    <section id="properties" class="band-standard">
+      <div class="container">
+        <div class="properties-top">
+          <div class="properties-intro">
+            <span class="eyebrow" data-i18n="props.eyebrow">Listings</span>
+            <h2 class="section-title" data-i18n="props.title">Featured Properties</h2>
+            <p class="section-lead" data-i18n="props.lead">
+              Filter by property type and enquire directly on WhatsApp for survey details, layout plans, and site visit scheduling.
+            </p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter properties by type">
+            <button type="button" data-filter="all" aria-pressed="true" class="filter-btn is-active" data-i18n="props.filterAll">All</button>
+            <button type="button" data-filter="plot" aria-pressed="false" class="filter-btn" data-i18n="props.filterPlot">Open Plots</button>
+            <button type="button" data-filter="villa" aria-pressed="false" class="filter-btn" data-i18n="props.filterVilla">Villas</button>
+            <button type="button" data-filter="commercial" aria-pressed="false" class="filter-btn" data-i18n="props.filterCommercial">Commercial</button>
+          </div>
+        </div>
+
+        <div id="property-grid" class="property-grid">
+
+          <!-- PLACEHOLDER CARD 1 -->
+          <article data-category="plot" class="property-card">
+            <div class="property-media">
+              <!-- Replace placeholder icon/span with: <img src="images/plot-1.webp" alt="Open plot in Diwancheruvu" loading="lazy" decoding="async" /> -->
+              <svg class="icon icon-xl media-placeholder-icon" aria-hidden="true"><use href="#i-map-marked" /></svg>
+              <span class="media-placeholder-text" data-i18n="props.phPlot">Plot Photo Placeholder (16:10)</span>
+              <span class="tag-type" data-i18n="props.tagPlot">Open Plot</span>
+              <span class="tag-sample" data-i18n="props.tagSample">Sample</span>
+            </div>
+            <div class="property-body">
+              <p class="property-loc">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin" /></svg>
+                <span data-i18n="props.c1Loc">Diwancheruvu &bull; Near NH-16</span>
+              </p>
+              <h3 class="property-title" data-i18n="props.c1Title">Residential Open Plot &mdash; Layout Name</h3>
+              <p class="property-desc" data-i18n="props.c1Desc">Clear-approach residential plot placeholder. Update with exact layout details, LP number, and landmark distance.</p>
+
+              <dl class="spec-grid">
+                <div>
+                  <dt data-i18n="props.lblPlotArea">Plot Area</dt>
+                  <dd><svg class="icon icon-sm accent" aria-hidden="true"><use href="#i-ruler" /></svg><span data-i18n="props.c1Area">[Area] Sq. Yds.</span></dd>
+                </div>
+                <div>
+                  <dt data-i18n="props.lblFacing">Facing</dt>
+                  <dd><svg class="icon icon-sm accent" aria-hidden="true"><use href="#i-compass" /></svg><span data-i18n="props.c1Facing">East / Corner</span></dd>
+                </div>
+                <div>
+                  <dt data-i18n="props.lblApproval">Approval</dt>
+                  <dd>DTCP / AP RERA*</dd>
+                </div>
+                <div>
+                  <dt data-i18n="props.lblRoad">Approach Road</dt>
+                  <dd><svg class="icon icon-sm accent" aria-hidden="true"><use href="#i-road" /></svg><span data-i18n="props.c1Road">[Width] ft Road</span></dd>
+                </div>
+              </dl>
+
+              <div class="property-footer">
+                <div>
+                  <span class="price-label" data-i18n="props.lblPricing">Pricing</span>
+                  <span class="price-value" data-i18n="props.valPOR">Price on Request</span>
+                </div>
+                <a href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20please%20share%20details%20for%20your%20Residential%20Open%20Plot%20in%20Diwancheruvu." target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm">
+                  <svg class="icon icon-fill icon-sm" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                  <span data-i18n="cta.enquireShort">Enquire</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PLACEHOLDER CARD 2 -->
+          <article data-category="villa" class="property-card">
+            <div class="property-media">
+              <!-- Replace placeholder icon/span with: <img src="images/villa-1.webp" alt="Gated community villa in Bommuru" loading="lazy" decoding="async" /> -->
+              <svg class="icon icon-xl media-placeholder-icon" aria-hidden="true"><use href="#i-house" /></svg>
+              <span class="media-placeholder-text" data-i18n="props.phVilla">Villa Photo Placeholder (16:10)</span>
+              <span class="tag-type" data-i18n="props.tagVilla">Villa</span>
+              <span class="tag-sample" data-i18n="props.tagSample">Sample</span>
+            </div>
+            <div class="property-body">
+              <p class="property-loc">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin" /></svg>
+                <span data-i18n="props.c2Loc">Bommuru &bull; Rajahmundry</span>
+              </p>
+              <h3 class="property-title" data-i18n="props.c2Title">Independent / Gated Villa &mdash; Project Name</h3>
+              <p class="property-desc" data-i18n="props.c2Desc">Modern residential villa placeholder. Update with BHK configuration, built-up area, and possession timeline.</p>
+
+              <dl class="spec-grid">
+                <div>
+                  <dt data-i18n="props.lblBuiltup">Plot / Built-up</dt>
+                  <dd><svg class="icon icon-sm accent" aria-hidden="true"><use href="#i-ruler" /></svg><span data-i18n="props.c2Area">[Area] Sq. Ft.</span></dd>
+                </div>
+                <div>
+                  <dt data-i18n="props.lblConfig">Configuration</dt>
+                  <dd>3 / 4 BHK</dd>
+                </div>
+                <div>
+                  <dt data-i18n="props.lblApproval">Approval</dt>
+                  <dd data-i18n="props.c2Approval">Municipal / AP RERA*</dd>
+                </div>
+                <div>
+                  <dt data-i18n="props.lblFacing">Facing</dt>
+                  <dd><svg class="icon icon-sm accent" aria-hidden="true"><use href="#i-compass" /></svg><span data-i18n="props.c2Facing">East / North</span></dd>
+                </div>
+              </dl>
+
+              <div class="property-footer">
+                <div>
+                  <span class="price-label" data-i18n="props.lblPricing">Pricing</span>
+                  <span class="price-value" data-i18n="props.valPOR">Price on Request</span>
+                </div>
+                <a href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20please%20share%20details%20for%20Villa%20options%20in%20Bommuru%2C%20Rajahmundry." target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm">
+                  <svg class="icon icon-fill icon-sm" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                  <span data-i18n="cta.enquireShort">Enquire</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PLACEHOLDER CARD 3 -->
+          <article data-category="commercial" class="property-card">
+            <div class="property-media">
+              <!-- Replace placeholder icon/span with: <img src="images/commercial-1.webp" alt="Commercial land near Morampudi / Rajanagaram" loading="lazy" decoding="async" /> -->
+              <svg class="icon icon-xl media-placeholder-icon" aria-hidden="true"><use href="#i-building" /></svg>
+              <span class="media-placeholder-text" data-i18n="props.phComm">Commercial Photo Placeholder (16:10)</span>
+              <span class="tag-type" data-i18n="props.tagComm">Commercial</span>
+              <span class="tag-sample" data-i18n="props.tagSample">Sample</span>
+            </div>
+            <div class="property-body">
+              <p class="property-loc">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-pin" /></svg>
+                <span data-i18n="props.c3Loc">Morampudi / Rajanagaram</span>
+              </p>
+              <h3 class="property-title" data-i18n="props.c3Title">Commercial / Highway Plot &mdash; Site Name</h3>
+              <p class="property-desc" data-i18n="props.c3Desc">Highway-facing commercial or warehouse parcel placeholder. Update with frontage width, zoning, and exact survey details.</p>
+
+              <dl class="spec-grid">
+                <div>
+                  <dt data-i18n="props.lblExtent">Total Extent</dt>
+                  <dd><svg class="icon icon-sm accent" aria-hidden="true"><use href="#i-ruler" /></svg><span data-i18n="props.c3Area">[Area] Sq. Yds.</span></dd>
+                </div>
+                <div>
+                  <dt data-i18n="props.lblZoning">Zoning</dt>
+                  <dd data-i18n="props.c3Zoning">Commercial / Mixed</dd>
+                </div>
+                <div>
+                  <dt data-i18n="props.lblApproval">Approval</dt>
+                  <dd data-i18n="props.c3Approval">GUDA / Local Body*</dd>
+                </div>
+                <div>
+                  <dt data-i18n="props.lblFrontage">Frontage</dt>
+                  <dd><svg class="icon icon-sm accent" aria-hidden="true"><use href="#i-road" /></svg><span data-i18n="props.c3Front">[Width] ft Main Road</span></dd>
+                </div>
+              </dl>
+
+              <div class="property-footer">
+                <div>
+                  <span class="price-label" data-i18n="props.lblPricing">Pricing</span>
+                  <span class="price-value" data-i18n="props.valPOR">Price on Request</span>
+                </div>
+                <a href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20please%20share%20details%20for%20Commercial%20land%20options%20near%20Morampudi%20or%20Rajanagaram." target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm">
+                  <svg class="icon icon-fill icon-sm" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                  <span data-i18n="cta.enquireShort">Enquire</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="placeholder-note" data-i18n="props.note">
+          *Placeholder listings shown above &mdash; replace bracketed specs and approval status (DTCP, GUDA, municipal, or AP RERA as applicable per survey jurisdiction) with live inventory before publishing.
+        </p>
+      </div>
+    </section>
+
+    <!-- Land Area Converter (Sq. Yds / Cents / Acres / Sq. Ft / Sq. M) -->
+    <section id="converter" class="band-muted">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow" data-i18n="conv.eyebrow">Buyer Tool</span>
+          <h2 class="section-title" data-i18n="conv.title">Land Area Converter</h2>
+          <p class="section-lead" data-i18n="conv.lead">
+            Convert Andhra Pradesh plot measurements instantly between Sq. Yards (Gajam), Cents, Acres, Sq. Feet, and Sq. Meters &mdash; with an optional budget estimator.
           </p>
         </div>
 
-        <!-- Category Filter Tabs -->
-        <div class="flex flex-wrap gap-2" role="group" aria-label="Filter properties by type">
-          <button type="button" data-filter="all" aria-pressed="true" class="filter-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-full bg-amber-500 text-slate-950 border border-amber-500 transition">
-            All
-          </button>
-          <button type="button" data-filter="plot" aria-pressed="false" class="filter-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-full bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition">
-            Open Plots
-          </button>
-          <button type="button" data-filter="villa" aria-pressed="false" class="filter-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-full bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition">
-            Villas
-          </button>
-          <button type="button" data-filter="commercial" aria-pressed="false" class="filter-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-full bg-slate-900 text-slate-300 border border-slate-700 hover:border-amber-400 transition">
-            Commercial
-          </button>
+        <div class="converter-shell">
+          <div class="conv-controls">
+            <div class="field">
+              <label for="conv-value" data-i18n="conv.lblValue">Enter Land Area</label>
+              <input id="conv-value" type="number" inputmode="decimal" min="0" step="any" value="200" placeholder="e.g. 200" data-i18n-placeholder="conv.phValue" />
+            </div>
+
+            <div class="field">
+              <label for="conv-unit" data-i18n="conv.lblUnit">From Unit</label>
+              <select id="conv-unit">
+                <option value="sqyd" data-i18n="unit.sqyd">Sq. Yards (Gajam)</option>
+                <option value="cent" data-i18n="unit.cent">Cents</option>
+                <option value="acre" data-i18n="unit.acre">Acres</option>
+                <option value="sqft" data-i18n="unit.sqft">Sq. Feet</option>
+                <option value="sqm" data-i18n="unit.sqm">Sq. Meters</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="conv-presets" role="group" aria-label="Quick plot size presets">
+            <span class="conv-preset-label" data-i18n="conv.presets">Quick sizes:</span>
+            <button type="button" class="preset-chip" data-preset-val="150" data-preset-unit="sqyd" data-i18n="conv.p150">150 Sq. Yds</button>
+            <button type="button" class="preset-chip" data-preset-val="200" data-preset-unit="sqyd" data-i18n="conv.p200">200 Sq. Yds</button>
+            <button type="button" class="preset-chip" data-preset-val="300" data-preset-unit="sqyd" data-i18n="conv.p300">300 Sq. Yds</button>
+            <button type="button" class="preset-chip" data-preset-val="5" data-preset-unit="cent" data-i18n="conv.p5c">5 Cents</button>
+            <button type="button" class="preset-chip" data-preset-val="1" data-preset-unit="acre" data-i18n="conv.p1a">1 Acre</button>
+          </div>
+
+          <div class="conv-results" aria-live="polite">
+            <div class="unit-tile is-source" data-unit-card="sqyd">
+              <span class="unit-name" data-i18n="unit.sqyd">Sq. Yards (Gajam)</span>
+              <span class="unit-val" id="out-sqyd">200</span>
+            </div>
+            <div class="unit-tile" data-unit-card="cent">
+              <span class="unit-name" data-i18n="unit.cent">Cents</span>
+              <span class="unit-val" id="out-cent">4.132</span>
+            </div>
+            <div class="unit-tile" data-unit-card="acre">
+              <span class="unit-name" data-i18n="unit.acre">Acres</span>
+              <span class="unit-val" id="out-acre">0.041322</span>
+            </div>
+            <div class="unit-tile" data-unit-card="sqft">
+              <span class="unit-name" data-i18n="unit.sqft">Sq. Feet</span>
+              <span class="unit-val" id="out-sqft">1,800</span>
+            </div>
+            <div class="unit-tile" data-unit-card="sqm">
+              <span class="unit-name" data-i18n="unit.sqm">Sq. Meters</span>
+              <span class="unit-val" id="out-sqm">167.225</span>
+            </div>
+          </div>
+
+          <!-- Optional Cost Estimator -->
+          <div class="conv-estimator">
+            <div class="field">
+              <label for="conv-rate" data-i18n="conv.lblRate">Optional Rate in &#8377;</label>
+              <input id="conv-rate" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 25000" data-i18n-placeholder="conv.phRate" />
+            </div>
+
+            <div class="field">
+              <label for="conv-rate-unit" data-i18n="conv.lblRateUnit">Rate Applied</label>
+              <select id="conv-rate-unit">
+                <option value="sqyd" data-i18n="unit.perSqyd">Per Sq. Yard</option>
+                <option value="cent" data-i18n="unit.perCent">Per Cent</option>
+                <option value="acre" data-i18n="unit.perAcre">Per Acre</option>
+                <option value="sqft" data-i18n="unit.perSqft">Per Sq. Foot</option>
+              </select>
+            </div>
+
+            <div class="price-out-box" aria-live="polite">
+              <span class="price-out-label" data-i18n="conv.estLabel">Estimated Property Value</span>
+              <span class="price-out-main" id="conv-price-main">&mdash;</span>
+              <span class="price-out-sub" id="conv-price-sub" data-i18n="conv.estHint">Enter a rate to estimate total cost</span>
+            </div>
+          </div>
+
+          <div class="conv-footer">
+            <p class="conv-formulas" data-i18n="conv.formulas">
+              Standard conversion: 1 Acre = 100 Cents = 4,840 Sq. Yds = 43,560 Sq. Ft &bull; 1 Cent = 48.4 Sq. Yds = 435.6 Sq. Ft &bull; 1 Sq. Yd = 9 Sq. Ft &approx; 0.8361 Sq. M.
+            </p>
+            <div class="conv-actions">
+              <button type="button" id="conv-copy" class="btn btn-outline btn-sm">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-copy" /></svg>
+                <span id="conv-copy-label" data-i18n="conv.copy">Copy</span>
+              </button>
+              <button type="button" id="conv-reset" class="btn btn-dark btn-sm">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-reset" /></svg>
+                <span data-i18n="conv.reset">Clear</span>
+              </button>
+              <a id="conv-wa-link" href="https://wa.me/917013795769" target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm">
+                <svg class="icon icon-fill icon-sm" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                <span data-i18n="conv.findPlots">Find Plots of This Size</span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
-
-      <!-- Cards Grid -->
-      <div id="property-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-
-        <!-- PLACEHOLDER CARD 1: Replace title, specs, price, approval status, and image before going live -->
-        <article data-category="plot" class="property-card rounded-2xl bg-slate-900/70 border border-slate-800 overflow-hidden hover:border-amber-500/50 transition flex flex-col">
-          <div class="relative aspect-[16/10] bg-gradient-to-br from-slate-800 via-slate-900 to-amber-950/50 flex flex-col items-center justify-center p-6 text-center border-b border-slate-800">
-            <!-- Swap this placeholder block with: <img src="images/plot-1.jpg" alt="Open plot in Diwancheruvu" loading="lazy" class="w-full h-full object-cover" /> -->
-            <i class="fa-solid fa-map-location-dot text-amber-400/70 text-4xl mb-2" aria-hidden="true"></i>
-            <span class="text-xs text-slate-400 font-medium">Plot Photo Placeholder (16:10)</span>
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-500 text-slate-950 text-[11px] font-bold">Open Plot</span>
-            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-950/85 border border-slate-700 text-slate-300 text-[11px] font-medium">Sample</span>
-          </div>
-          <div class="p-6 flex flex-col flex-1">
-            <p class="text-xs font-semibold text-amber-400 flex items-center gap-1.5 mb-1.5">
-              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>Diwancheruvu &bull; Near NH-16
-            </p>
-            <h3 class="text-lg font-bold text-white mb-2">Residential Open Plot &mdash; Layout Name</h3>
-            <p class="text-xs text-slate-400 mb-5">Clear-approach residential plot placeholder. Update with exact layout details, LP number, and landmark distance.</p>
-
-            <dl class="grid grid-cols-2 gap-3 text-xs border-y border-slate-800 py-4 mb-5">
-              <div>
-                <dt class="text-slate-500">Plot Area</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5"><i class="fa-solid fa-ruler-combined text-amber-400 mr-1" aria-hidden="true"></i>[Area] Sq. Yds.</dd>
-              </div>
-              <div>
-                <dt class="text-slate-500">Facing</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5"><i class="fa-solid fa-compass text-amber-400 mr-1" aria-hidden="true"></i>East / Corner</dd>
-              </div>
-              <div>
-                <dt class="text-slate-500">Approval</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5">DTCP / AP RERA*</dd>
-              </div>
-              <div>
-                <dt class="text-slate-500">Approach Road</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5"><i class="fa-solid fa-road text-amber-400 mr-1" aria-hidden="true"></i>[Width] ft Road</dd>
-              </div>
-            </dl>
-
-            <div class="mt-auto flex items-center justify-between gap-3">
-              <div>
-                <span class="block text-[11px] text-slate-400">Pricing</span>
-                <span class="text-sm font-bold text-white">Price on Request</span>
-              </div>
-              <a href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20please%20share%20details%20for%20your%20Residential%20Open%20Plot%20in%20Diwancheruvu." target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold transition">
-                <i class="fa-brands fa-whatsapp text-sm mr-1.5" aria-hidden="true"></i>Enquire
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- PLACEHOLDER CARD 2: Replace title, specs, price, approval status, and image before going live -->
-        <article data-category="villa" class="property-card rounded-2xl bg-slate-900/70 border border-slate-800 overflow-hidden hover:border-amber-500/50 transition flex flex-col">
-          <div class="relative aspect-[16/10] bg-gradient-to-br from-slate-800 via-slate-900 to-amber-950/50 flex flex-col items-center justify-center p-6 text-center border-b border-slate-800">
-            <!-- Swap this placeholder block with: <img src="images/villa-1.jpg" alt="Gated community villa in Bommuru" loading="lazy" class="w-full h-full object-cover" /> -->
-            <i class="fa-solid fa-house text-amber-400/70 text-4xl mb-2" aria-hidden="true"></i>
-            <span class="text-xs text-slate-400 font-medium">Villa Photo Placeholder (16:10)</span>
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-500 text-slate-950 text-[11px] font-bold">Villa</span>
-            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-950/85 border border-slate-700 text-slate-300 text-[11px] font-medium">Sample</span>
-          </div>
-          <div class="p-6 flex flex-col flex-1">
-            <p class="text-xs font-semibold text-amber-400 flex items-center gap-1.5 mb-1.5">
-              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>Bommuru &bull; Rajahmundry
-            </p>
-            <h3 class="text-lg font-bold text-white mb-2">Independent / Gated Villa &mdash; Project Name</h3>
-            <p class="text-xs text-slate-400 mb-5">Modern residential villa placeholder. Update with BHK configuration, built-up area, and possession timeline.</p>
-
-            <dl class="grid grid-cols-2 gap-3 text-xs border-y border-slate-800 py-4 mb-5">
-              <div>
-                <dt class="text-slate-500">Plot / Built-up</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5"><i class="fa-solid fa-ruler-combined text-amber-400 mr-1" aria-hidden="true"></i>[Area] Sq. Ft.</dd>
-              </div>
-              <div>
-                <dt class="text-slate-500">Configuration</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5">3 / 4 BHK</dd>
-              </div>
-              <div>
-                <dt class="text-slate-500">Approval</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5">Municipal / AP RERA*</dd>
-              </div>
-              <div>
-                <dt class="text-slate-500">Facing</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5"><i class="fa-solid fa-compass text-amber-400 mr-1" aria-hidden="true"></i>East / North</dd>
-              </div>
-            </dl>
-
-            <div class="mt-auto flex items-center justify-between gap-3">
-              <div>
-                <span class="block text-[11px] text-slate-400">Pricing</span>
-                <span class="text-sm font-bold text-white">Price on Request</span>
-              </div>
-              <a href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20please%20share%20details%20for%20Villa%20options%20in%20Bommuru%2C%20Rajahmundry." target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold transition">
-                <i class="fa-brands fa-whatsapp text-sm mr-1.5" aria-hidden="true"></i>Enquire
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- PLACEHOLDER CARD 3: Replace title, specs, price, approval status, and image before going live -->
-        <article data-category="commercial" class="property-card rounded-2xl bg-slate-900/70 border border-slate-800 overflow-hidden hover:border-amber-500/50 transition flex flex-col">
-          <div class="relative aspect-[16/10] bg-gradient-to-br from-slate-800 via-slate-900 to-amber-950/50 flex flex-col items-center justify-center p-6 text-center border-b border-slate-800">
-            <!-- Swap this placeholder block with: <img src="images/commercial-1.jpg" alt="Commercial land near Morampudi / Rajanagaram" loading="lazy" class="w-full h-full object-cover" /> -->
-            <i class="fa-solid fa-building text-amber-400/70 text-4xl mb-2" aria-hidden="true"></i>
-            <span class="text-xs text-slate-400 font-medium">Commercial Photo Placeholder (16:10)</span>
-            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-500 text-slate-950 text-[11px] font-bold">Commercial</span>
-            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-950/85 border border-slate-700 text-slate-300 text-[11px] font-medium">Sample</span>
-          </div>
-          <div class="p-6 flex flex-col flex-1">
-            <p class="text-xs font-semibold text-amber-400 flex items-center gap-1.5 mb-1.5">
-              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>Morampudi / Rajanagaram
-            </p>
-            <h3 class="text-lg font-bold text-white mb-2">Commercial / Highway Plot &mdash; Site Name</h3>
-            <p class="text-xs text-slate-400 mb-5">Highway-facing commercial or warehouse parcel placeholder. Update with frontage width, zoning, and exact survey details.</p>
-
-            <dl class="grid grid-cols-2 gap-3 text-xs border-y border-slate-800 py-4 mb-5">
-              <div>
-                <dt class="text-slate-500">Total Extent</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5"><i class="fa-solid fa-ruler-combined text-amber-400 mr-1" aria-hidden="true"></i>[Area] Sq. Yds.</dd>
-              </div>
-              <div>
-                <dt class="text-slate-500">Zoning</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5">Commercial / Mixed</dd>
-              </div>
-              <div>
-                <dt class="text-slate-500">Approval</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5">GUDA / Local Body*</dd>
-              </div>
-              <div>
-                <dt class="text-slate-500">Frontage</dt>
-                <dd class="text-slate-200 font-semibold mt-0.5"><i class="fa-solid fa-road text-amber-400 mr-1" aria-hidden="true"></i>[Width] ft Main Road</dd>
-              </div>
-            </dl>
-
-            <div class="mt-auto flex items-center justify-between gap-3">
-              <div>
-                <span class="block text-[11px] text-slate-400">Pricing</span>
-                <span class="text-sm font-bold text-white">Price on Request</span>
-              </div>
-              <a href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20please%20share%20details%20for%20Commercial%20land%20options%20near%20Morampudi%20or%20Rajanagaram." target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold transition">
-                <i class="fa-brands fa-whatsapp text-sm mr-1.5" aria-hidden="true"></i>Enquire
-              </a>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Remove this note once sample cards are replaced with live inventory -->
-      <p class="mt-6 text-xs text-slate-500 text-center">
-        *Placeholder listings shown above &mdash; replace bracketed specs and approval status (DTCP, GUDA, municipal, or AP RERA as applicable per survey jurisdiction) with current live inventory before publishing.
-      </p>
     </section>
 
     <!-- Key Operating Hubs -->
-    <section id="locations" class="scroll-mt-20 py-20 bg-slate-900/50 border-y border-slate-800">
-      <div class="max-w-7xl mx-auto px-6">
-        <div class="text-center max-w-2xl mx-auto mb-14">
-          <span class="text-xs font-bold tracking-widest uppercase text-amber-400 block mb-2">Coverage</span>
-          <h2 class="text-3xl font-bold text-white mb-4 font-serif">Strategic Growth Hubs</h2>
-          <p class="text-slate-400">We focus on active residential, commercial, and highway corridors across Rajahmundry and East Godavari.</p>
+    <section id="locations" class="band-standard">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow" data-i18n="loc.eyebrow">Coverage</span>
+          <h2 class="section-title" data-i18n="loc.title">Strategic Growth Hubs</h2>
+          <p class="section-lead" data-i18n="loc.lead">We focus on active residential, commercial, and highway corridors across Rajahmundry and East Godavari.</p>
         </div>
 
-        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 text-center hover:border-amber-500/50 transition">
-            <i class="fa-solid fa-location-dot text-amber-400 text-2xl mb-3" aria-hidden="true"></i>
-            <h3 class="font-bold text-white text-base">Diwancheruvu</h3>
-            <p class="text-xs text-slate-400 mt-1">Prime Residential</p>
+        <div class="locations-grid">
+          <div class="hub-card">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-pin" /></svg>
+            <h3 data-i18n="loc.h1">Diwancheruvu</h3>
+            <p data-i18n="loc.h1Sub">Prime Residential</p>
           </div>
-          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 text-center hover:border-amber-500/50 transition">
-            <i class="fa-solid fa-industry text-amber-400 text-2xl mb-3" aria-hidden="true"></i>
-            <h3 class="font-bold text-white text-base">Rajanagaram</h3>
-            <p class="text-xs text-slate-400 mt-1">Growth Corridor</p>
+          <div class="hub-card">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-industry" /></svg>
+            <h3 data-i18n="loc.h2">Rajanagaram</h3>
+            <p data-i18n="loc.h2Sub">Growth Corridor</p>
           </div>
-          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 text-center hover:border-amber-500/50 transition">
-            <i class="fa-solid fa-city text-amber-400 text-2xl mb-3" aria-hidden="true"></i>
-            <h3 class="font-bold text-white text-base">Rajahmundry City</h3>
-            <p class="text-xs text-slate-400 mt-1">Urban Properties</p>
+          <div class="hub-card">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-city" /></svg>
+            <h3 data-i18n="loc.h3">Rajahmundry City</h3>
+            <p data-i18n="loc.h3Sub">Urban Properties</p>
           </div>
-          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 text-center hover:border-amber-500/50 transition">
-            <i class="fa-solid fa-building text-amber-400 text-2xl mb-3" aria-hidden="true"></i>
-            <h3 class="font-bold text-white text-base">Morampudi</h3>
-            <p class="text-xs text-slate-400 mt-1">Commercial Hub</p>
+          <div class="hub-card">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-building" /></svg>
+            <h3 data-i18n="loc.h4">Morampudi</h3>
+            <p data-i18n="loc.h4Sub">Commercial Hub</p>
           </div>
-          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 text-center hover:border-amber-500/50 transition">
-            <i class="fa-solid fa-house text-amber-400 text-2xl mb-3" aria-hidden="true"></i>
-            <h3 class="font-bold text-white text-base">Bommuru</h3>
-            <p class="text-xs text-slate-400 mt-1">Villa Projects</p>
+          <div class="hub-card">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-house" /></svg>
+            <h3 data-i18n="loc.h5">Bommuru</h3>
+            <p data-i18n="loc.h5Sub">Villa Projects</p>
           </div>
-          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 text-center hover:border-amber-500/50 transition">
-            <i class="fa-solid fa-bridge text-amber-400 text-2xl mb-3" aria-hidden="true"></i>
-            <h3 class="font-bold text-white text-base">Kovvur</h3>
-            <p class="text-xs text-slate-400 mt-1">Strategic Plots</p>
+          <div class="hub-card">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-bridge" /></svg>
+            <h3 data-i18n="loc.h6">Kovvur</h3>
+            <p data-i18n="loc.h6Sub">Strategic Plots</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Core Services / Value Pillars -->
-    <section id="services" class="scroll-mt-20 py-24 max-w-7xl mx-auto px-6">
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <span class="text-xs font-bold tracking-widest uppercase text-amber-400 block mb-2">How We Help</span>
-        <h2 class="text-3xl font-bold text-white mb-4 font-serif">Services Built Around Clarity</h2>
-        <p class="text-slate-400">Practical support for buyers, investors, and sellers from initial shortlist to final registration.</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div class="p-8 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-amber-500/40 transition">
-          <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-6">
-            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-3">Legal Due Diligence</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            Thorough review of link documents, EC (Encumbrance Certificate), and applicable AP RERA, DTCP, GUDA, or municipal approvals before shortlisting any property.
-          </p>
+    <!-- Core Services -->
+    <section id="services" class="band-muted">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow" data-i18n="srv.eyebrow">How We Help</span>
+          <h2 class="section-title" data-i18n="srv.title">Services Built Around Clarity</h2>
+          <p class="section-lead" data-i18n="srv.lead">Practical support for buyers, investors, and sellers from initial shortlist to final registration.</p>
         </div>
 
-        <div class="p-8 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-amber-500/40 transition">
-          <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-6">
-            <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-shield" /></svg>
+            </div>
+            <h3 data-i18n="srv.s1Title">Legal Due Diligence</h3>
+            <p data-i18n="srv.s1Desc">Thorough review of link documents, EC (Encumbrance Certificate), and applicable AP RERA, DTCP, GUDA, or municipal approvals before shortlisting any property.</p>
           </div>
-          <h3 class="text-xl font-bold text-white mb-3">Fair &amp; Transparent Deal Closure</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            For sellers: direct access to an active network of buyers in Rajahmundry, realistic local pricing guidance, and smooth coordination through closing.
-          </p>
-        </div>
 
-        <div class="p-8 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-amber-500/40 transition">
-          <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl mb-6">
-            <i class="fa-solid fa-file-signature" aria-hidden="true"></i>
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-chart" /></svg>
+            </div>
+            <h3 data-i18n="srv.s2Title">Fair &amp; Transparent Deal Closure</h3>
+            <p data-i18n="srv.s2Desc">For sellers: direct access to an active network of buyers in Rajahmundry, realistic local pricing guidance, and smooth coordination through closing.</p>
           </div>
-          <h3 class="text-xl font-bold text-white mb-3">End-to-End Registration Support</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            Hands-on assistance with deed preparation, document drafting, sub-registrar slot booking, and registration day coordination.
-          </p>
+
+          <div class="service-card">
+            <div class="service-icon-box">
+              <svg class="icon icon-lg" aria-hidden="true"><use href="#i-doc-pen" /></svg>
+            </div>
+            <h3 data-i18n="srv.s3Title">End-to-End Registration Support</h3>
+            <p data-i18n="srv.s3Desc">Hands-on assistance with deed preparation, document drafting, sub-registrar slot booking, and registration day coordination.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Contact & Office Section -->
-    <section id="contact" class="scroll-mt-20 py-20 bg-slate-900/80 border-t border-slate-800">
-      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+    <section id="contact" class="band-contact">
+      <div class="container contact-grid">
         <div>
-          <span class="text-xs font-bold tracking-widest uppercase text-amber-400 block mb-2">Get in Touch</span>
-          <h2 class="text-3xl font-bold text-white font-serif mb-4">Visit Our Office or Call Today</h2>
-          <p class="text-slate-400 mb-8 leading-relaxed">
-            Drop by our office in Diwancheruvu or call directly to arrange an on-site property inspection.
-          </p>
+          <span class="eyebrow" data-i18n="cnt.eyebrow">Get in Touch</span>
+          <h2 class="section-title" data-i18n="cnt.title">Visit Our Office or Call Today</h2>
+          <p class="section-lead" data-i18n="cnt.lead">Drop by our office in Diwancheruvu or call directly to arrange an on-site property inspection.</p>
 
-          <div class="space-y-6 text-sm">
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-map-pin" aria-hidden="true"></i>
+          <div class="contact-list">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-pin" /></svg>
               </div>
               <div>
-                <h3 class="font-bold text-white">Office Location</h3>
-                <p class="text-slate-300 mt-0.5 leading-relaxed">
-                  3-121/5, Madhuranagar, Diwancheruvu, Rajanagaram, Rajahmundry, East Godavari &ndash; 533296
-                </p>
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=3-121%2F5%2C+Madhuranagar%2C+Diwancheruvu%2C+Rajanagaram%2C+Rajahmundry+533296" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-amber-400 font-semibold text-xs mt-2 hover:underline">
-                  Open in Google Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px]" aria-hidden="true"></i>
+                <h3 data-i18n="cnt.addrTitle">Office Location</h3>
+                <p data-i18n="cnt.addr">3-121/5, Madhuranagar, Diwancheruvu, Rajanagaram, Rajahmundry, East Godavari &ndash; 533296</p>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=3-121%2F5%2C+Madhuranagar%2C+Diwancheruvu%2C+Rajanagaram%2C+Rajahmundry+533296" target="_blank" rel="noopener noreferrer" class="map-link">
+                  <span data-i18n="cnt.mapsLink">Open in Google Maps</span>
+                  <svg class="icon icon-sm" style="width:0.8rem;height:0.8rem;" aria-hidden="true"><use href="#i-external" /></svg>
                 </a>
               </div>
             </div>
 
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-phone" /></svg>
               </div>
               <div>
-                <h3 class="font-bold text-white">Phone Numbers</h3>
-                <p class="text-slate-300 mt-0.5 flex flex-wrap gap-x-2 gap-y-1">
-                  <a href="tel:+917013795769" class="hover:text-amber-400 transition">+91 70137 95769</a>
-                  <span class="text-slate-600" aria-hidden="true">/</span>
-                  <a href="tel:+919640928762" class="hover:text-amber-400 transition">+91 96409 28762</a>
+                <h3 data-i18n="cnt.phoneTitle">Phone Numbers</h3>
+                <p class="phone-row">
+                  <a href="tel:+917013795769">+91 70137 95769</a>
+                  <span style="color:var(--border-soft);" aria-hidden="true">/</span>
+                  <a href="tel:+919640928762">+91 96409 28762</a>
                 </p>
-                <p class="text-xs text-slate-500 mt-1">Primary / WhatsApp: +91 70137 95769</p>
+                <p style="font-size:0.75rem;color:var(--text-500);margin-top:0.2rem;" data-i18n="cnt.phoneSub">Primary / WhatsApp: +91 70137 95769</p>
               </div>
             </div>
 
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-clock" aria-hidden="true"></i>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-clock" /></svg>
               </div>
               <div>
-                <h3 class="font-bold text-white">Business Hours</h3>
-                <p class="text-slate-300 mt-0.5">All 7 Days: 10:00 AM &ndash; 8:00 PM</p>
+                <h3 data-i18n="cnt.hoursTitle">Business Hours</h3>
+                <p data-i18n="cnt.hours">All 7 Days: 10:00 AM &ndash; 8:00 PM</p>
               </div>
             </div>
           </div>
 
-          <!-- Optional Google Maps Embed: Paste your exact Share -> Embed iframe from Google Maps below -->
+          <!-- Optional Google Maps Embed: Uncomment and paste your Share -> Embed URL -->
           <!--
-          <div class="mt-8 rounded-2xl overflow-hidden border border-slate-800 aspect-[16/9]">
+          <div class="map-frame">
             <iframe
               src="PASTE_YOUR_GOOGLE_MAPS_EMBED_URL_HERE"
-              width="600"
-              height="340"
-              style="border:0;"
-              allowfullscreen=""
               loading="lazy"
+              allowfullscreen=""
               referrerpolicy="no-referrer-when-downgrade"
-              title="Niyansh Real Estates Office Location"
-              class="w-full h-full">
+              title="Niyansh Real Estates Office Location">
             </iframe>
           </div>
           -->
         </div>
 
         <!-- Quick Lead Form -->
-        <div class="bg-slate-950 p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-2xl">
-          <h3 class="text-xl font-bold text-white mb-1.5">Request Property Details</h3>
-          <p class="text-xs text-slate-400 mb-6">Share your requirement and connect with our team directly on WhatsApp.</p>
+        <div class="form-card">
+          <h3 data-i18n="form.title">Request Property Details</h3>
+          <p class="form-subtitle" data-i18n="form.subtitle">Share your requirement and connect with our team directly on WhatsApp.</p>
 
-          <form id="enquiry-form" novalidate class="space-y-4">
-            <div>
-              <label for="lead-name" class="block text-xs font-semibold text-slate-300 mb-1.5">Your Full Name</label>
-              <input id="lead-name" name="name" type="text" autocomplete="name" required placeholder="e.g. Ramesh Varma" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-amber-400 transition" />
-              <p id="name-error" class="hidden text-xs text-rose-400 mt-1" role="alert">Please enter your name.</p>
+          <form id="enquiry-form" novalidate class="lead-form">
+            <div class="field">
+              <label for="lead-name" data-i18n="form.lblName">Your Full Name</label>
+              <input id="lead-name" name="name" type="text" autocomplete="name" required placeholder="e.g. Ramesh Varma" data-i18n-placeholder="form.phName" />
+              <p id="name-error" class="field-error hidden" role="alert" data-i18n="form.errName">Please enter your name.</p>
             </div>
 
-            <div>
-              <label for="lead-phone" class="block text-xs font-semibold text-slate-300 mb-1.5">Mobile Number (10 digits)</label>
-              <input id="lead-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="e.g. 9876543210" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-amber-400 transition" />
-              <p id="phone-error" class="hidden text-xs text-rose-400 mt-1" role="alert">Please enter a valid 10-digit Indian mobile number.</p>
+            <div class="field">
+              <label for="lead-phone" data-i18n="form.lblPhone">Mobile Number (10 digits)</label>
+              <input id="lead-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="e.g. 9876543210" data-i18n-placeholder="form.phPhone" />
+              <p id="phone-error" class="field-error hidden" role="alert" data-i18n="form.errPhone">Please enter a valid 10-digit Indian mobile number.</p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label for="lead-interest" class="block text-xs font-semibold text-slate-300 mb-1.5">Interested In</label>
-                <select id="lead-interest" name="interest" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-400 transition">
-                  <option value="Residential Open Plots">Residential Open Plots</option>
-                  <option value="Commercial / Industrial Land">Commercial / Industrial Land</option>
-                  <option value="Gated Community Villas">Gated Community Villas</option>
-                  <option value="Selling My Property">I Want to Sell My Property</option>
+            <div class="form-row">
+              <div class="field">
+                <label for="lead-interest" data-i18n="form.lblInterest">Interested In</label>
+                <select id="lead-interest" name="interest">
+                  <option value="Residential Open Plots" data-i18n="form.optPlot">Residential Open Plots</option>
+                  <option value="Commercial / Industrial Land" data-i18n="form.optComm">Commercial / Industrial Land</option>
+                  <option value="Gated Community Villas" data-i18n="form.optVilla">Gated Community Villas</option>
+                  <option value="Selling My Property" data-i18n="form.optSell">I Want to Sell My Property</option>
                 </select>
               </div>
 
-              <div>
-                <label for="lead-location" class="block text-xs font-semibold text-slate-300 mb-1.5">Preferred Location</label>
-                <select id="lead-location" name="location" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-amber-400 transition">
-                  <option value="Any Hub in Rajahmundry">Any Hub</option>
-                  <option value="Diwancheruvu">Diwancheruvu</option>
-                  <option value="Rajanagaram">Rajanagaram</option>
-                  <option value="Rajahmundry City">Rajahmundry City</option>
-                  <option value="Morampudi">Morampudi</option>
-                  <option value="Bommuru">Bommuru</option>
-                  <option value="Kovvur">Kovvur</option>
+              <div class="field">
+                <label for="lead-location" data-i18n="form.lblLocation">Preferred Location</label>
+                <select id="lead-location" name="location">
+                  <option value="Any Hub in Rajahmundry" data-i18n="form.locAny">Any Hub</option>
+                  <option value="Diwancheruvu" data-i18n="loc.h1">Diwancheruvu</option>
+                  <option value="Rajanagaram" data-i18n="loc.h2">Rajanagaram</option>
+                  <option value="Rajahmundry City" data-i18n="loc.h3">Rajahmundry City</option>
+                  <option value="Morampudi" data-i18n="loc.h4">Morampudi</option>
+                  <option value="Bommuru" data-i18n="loc.h5">Bommuru</option>
+                  <option value="Kovvur" data-i18n="loc.h6">Kovvur</option>
                 </select>
               </div>
             </div>
 
-            <button type="submit" class="w-full py-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-xl shadow-lg shadow-amber-500/15 transition flex items-center justify-center gap-2">
-              <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i>
-              Send Enquiry via WhatsApp
+            <button type="submit" class="btn btn-amber form-submit">
+              <svg class="icon icon-fill icon-md" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+              <span data-i18n="form.submit">Send Enquiry via WhatsApp</span>
             </button>
           </form>
 
-          <!-- Fallback Confirmation Box (ensures mobile popup blockers never drop a lead) -->
-          <div id="form-success" class="hidden mt-5 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-sm text-emerald-200" role="status">
-            <p class="font-semibold mb-1.5">WhatsApp message is ready!</p>
-            <p class="text-xs text-slate-300 mb-3">If WhatsApp did not open automatically, tap the button below to send your enquiry.</p>
-            <a id="wa-fallback-link" href="https://wa.me/917013795769" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition">
-              <i class="fa-brands fa-whatsapp text-sm mr-1.5" aria-hidden="true"></i>Open WhatsApp Now
+          <!-- Popup-Blocker Fallback Confirmation -->
+          <div id="form-success" class="form-success hidden" role="status">
+            <strong data-i18n="form.okTitle">WhatsApp message is ready!</strong>
+            <p data-i18n="form.okDesc">If WhatsApp did not open automatically, tap the button below to send your enquiry.</p>
+            <a id="wa-fallback-link" href="https://wa.me/917013795769" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-sm">
+              <svg class="icon icon-fill icon-sm" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+              <span data-i18n="form.okBtn">Open WhatsApp Now</span>
             </a>
           </div>
         </div>
@@ -658,57 +2335,544 @@
   </main>
 
   <!-- Footer -->
-  <footer class="py-10 bg-slate-950 border-t border-slate-900">
-    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500 text-center md:text-left">
-      <div>
-        <p class="text-slate-300 font-semibold">&copy; <span id="current-year">2026</span> Niyansh Real Estates. All rights reserved.</p>
-        <p class="mt-1">Diwancheruvu, Rajanagaram, Rajahmundry, East Godavari &ndash; 533296</p>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand">&copy; <span id="current-year">2026</span> <span data-i18n="ftr.copy">Niyansh Real Estates. All rights reserved.</span></p>
+          <p class="footer-address" data-i18n="ftr.addr">Diwancheruvu, Rajanagaram, Rajahmundry, East Godavari &ndash; 533296</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about" data-i18n="ftr.about">About</a>
+          <a href="#properties" data-i18n="ftr.plots">Plots</a>
+          <a href="#converter" data-i18n="nav.converter">Converter</a>
+          <a href="#locations" data-i18n="nav.locations">Locations</a>
+          <a href="#services" data-i18n="nav.services">Services</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </div>
       </div>
-      <div class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-slate-400">
-        <a href="#about" class="hover:text-amber-400 transition">About</a>
-        <a href="#properties" class="hover:text-amber-400 transition">Plots</a>
-        <a href="#locations" class="hover:text-amber-400 transition">Locations</a>
-        <a href="#services" class="hover:text-amber-400 transition">Services</a>
-        <a href="#contact" class="hover:text-amber-400 transition">Contact</a>
-      </div>
+      <p class="footer-disclaimer" data-i18n="ftr.disclaimer">
+        Disclaimer: Property availability, dimensions, pricing, and statutory approval status (such as AP RERA, DTCP, GUDA, or municipal approvals) vary by layout and should be independently verified from original records prior to purchase.
+      </p>
     </div>
-    <p class="max-w-4xl mx-auto px-6 mt-6 text-[11px] text-slate-600 text-center leading-relaxed">
-      Disclaimer: Property availability, dimensions, pricing, and statutory approval status (such as AP RERA, DTCP, GUDA, or municipal approvals) vary by layout and should be independently verified from original records prior to purchase.
-    </p>
   </footer>
 
   <!-- Floating WhatsApp Quick Button -->
-  <a href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20I%20would%20like%20to%20enquire%20about%20available%20properties." target="_blank" rel="noopener noreferrer" aria-label="Chat with Niyansh Real Estates on WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 shadow-xl shadow-emerald-950/50 flex items-center justify-center transition transform hover:scale-105">
-    <i class="fa-brands fa-whatsapp text-3xl" aria-hidden="true"></i>
+  <a id="fab-wa-link" href="https://wa.me/917013795769?text=Hello%20Niyansh%20Real%20Estates%2C%20I%20would%20like%20to%20enquire%20about%20available%20properties." target="_blank" rel="noopener noreferrer" aria-label="Chat with Niyansh Real Estates on WhatsApp" data-i18n-aria="a11y.waFab" class="wa-fab">
+    <svg class="icon icon-fill" aria-hidden="true"><use href="#i-whatsapp" /></svg>
   </a>
 
-  <!-- Interactive Scripts -->
+  <!-- Lightweight Vanilla JS (i18n + Converter + Nav + Filter + Lead Form) -->
   <script>
     (function () {
       'use strict';
 
+      const WA_NUMBER = '917013795769';
+
+      // =========================================================
       // 1. Dynamic footer year
+      // =========================================================
       const yearEl = document.getElementById('current-year');
       if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
-      // 2. Mobile navigation toggle
+      // =========================================================
+      // 2. Bilingual EN / TE Dictionary (English auto-snapshotted from DOM)
+      // =========================================================
+      const TE = {
+        'a11y.skip': 'ప్రధాన విషయానికి వెళ్లండి',
+        'a11y.home': 'నియాన్ష్ రియల్ ఎస్టేట్స్ హోమ్',
+        'a11y.menu': 'నావిగేషన్ మెనూ తెరవండి లేదా మూయండి',
+        'a11y.waFab': 'వాట్సాప్‌లో నియాన్ష్ రియల్ ఎస్టేట్స్‌ను సంప్రదించండి',
+
+        'brand.name': 'నియాన్ష్',
+        'brand.sub': 'రియల్ ఎస్టేట్స్ • రాజమండ్రి',
+
+        'nav.about': 'మా గురించి',
+        'nav.properties': 'ప్రధాన ప్లాట్లు',
+        'nav.converter': 'కొలతలు',
+        'nav.converterFull': 'కొలతల కాలిక్యులేటర్',
+        'nav.locations': 'ప్రాంతాలు',
+        'nav.locationsLong': 'ప్రధాన ప్రాంతాలు',
+        'nav.services': 'సేవలు',
+        'nav.contact': 'సంప్రదించండి',
+
+        'cta.enquireNow': 'వివరాలు అడగండి',
+        'cta.enquireShort': 'వివరాలు',
+        'cta.callPrimary': 'కాల్ +91 70137 95769',
+        'cta.whatsappUs': 'వాట్సాప్ చేయండి',
+
+        'hero.badge': 'ధృవీకరించిన టైటిల్ & చట్టపరమైన పరిశీలన',
+        'hero.titleStart': 'మేలైన రియల్ ఎస్టేట్ పెట్టుబడులకు మీ వేదిక — ',
+        'hero.titleAccent': 'రాజమండ్రి',
+        'hero.copy': 'తూర్పు గోదావరి జిల్లాలో నివాస ఓపెన్ ప్లాట్లు, గేటెడ్ విల్లాలు, కమర్షియల్ మరియు ఇండస్ట్రియల్ స్థలాల లావాదేవీలలో పూర్తి పత్రాల పరిశీలన మరియు రిజిస్ట్రేషన్ సహకారంతో నియాన్ష్ రియల్ ఎస్టేట్స్ మీకు తోడుగా ఉంటుంది.',
+        'hero.ctaPrimary': 'సైట్ విజిట్ బుక్ చేయండి',
+        'hero.ctaSecondary': 'ప్రధాన ప్లాట్లు చూడండి',
+        'hero.phoneNote': 'నేరుగా మాట్లాడాలనుకుంటున్నారా? మా ప్రాపర్టీ డెస్క్‌కు కాల్ చేయండి:',
+
+        'about.eyebrow': 'నియాన్ష్ రియల్ ఎస్టేట్స్ గురించి',
+        'about.title': 'పారదర్శక లావాదేవీలు, స్థానిక మార్కెట్ అవగాహన',
+        'about.body1': 'రాజమండ్రి దివాన్‌చెరువులోని మధురానగర్ కేంద్రంగా పనిచేస్తున్న నియాన్ష్ రియల్ ఎస్టేట్స్, తూర్పు గోదావరి పరిసర ప్రాంతాలలో గృహ కొనుగోలుదారులు, పెట్టుబడిదారులు మరియు భూ యజమానులకు సరైన నిర్ణయాలు తీసుకోవడంలో సహాయపడుతుంది.',
+        'about.body2': 'NH-16 సమీపంలో నివాస ప్లాట్ కొనాలన్నా, వాణిజ్య స్థలాన్ని పరిశీలించాలన్నా, లేదా మీ ప్రాపర్టీని అమ్మాలన్నా — సైట్ విజిట్, పత్రాల పరిశీలన, ధరల మార్గదర్శనం నుండి సబ్-రిజిస్ట్రార్ రిజిస్ట్రేషన్ వరకు పూర్తి సహకారం అందిస్తాము.',
+        'about.check1': 'యజమాని-కొనుగోలుదారు మధ్య ప్రత్యక్ష స్పష్టత',
+        'about.check2': 'ప్రధాన ప్రాంతాలలో మార్గదర్శిత సైట్ విజిట్లు',
+        'about.check3': 'లింక్ డాక్యుమెంట్లు & EC పరిశీలన సహకారం',
+        'about.check4': 'మొదటి నుండి రిజిస్ట్రేషన్ వరకు సమన్వయం',
+        'about.stat1Title': 'ప్రధాన అభివృద్ధి ప్రాంతాలు',
+        'about.stat1Sub': 'రాజమండ్రి & తూర్పు గోదావరి పరిధిలో',
+        'about.stat2Val': '7 రోజులు',
+        'about.stat2Title': 'సైట్ విజిట్లు అందుబాటులో',
+        'about.stat2Sub': 'ప్రతిరోజూ ఉ. 10:00 – రా. 8:00',
+        'about.stat3Title': 'కొనుగోలుదారుల సలహా',
+        'about.stat3Sub': 'బడ్జెట్, అవసరాలకు తగిన ప్లాట్ల ఎంపిక',
+        'about.stat4Title': 'విక్రయదారుల సహకారం',
+        'about.stat4Sub': 'స్థానిక కొనుగోలుదారులకు నేరుగా చేరువ',
+
+        'props.eyebrow': 'ప్రాపర్టీ లిస్టింగ్‌లు',
+        'props.title': 'ప్రధాన ప్రాపర్టీలు',
+        'props.lead': 'ప్రాపర్టీ రకాన్ని బట్టి ఫిల్టర్ చేయండి; సర్వే వివరాలు, లేఅవుట్ ప్లాన్ మరియు సైట్ విజిట్ కోసం వాట్సాప్‌లో సంప్రదించండి.',
+        'props.filterAll': 'అన్నీ',
+        'props.filterPlot': 'ఓపెన్ ప్లాట్లు',
+        'props.filterVilla': 'విల్లాలు',
+        'props.filterCommercial': 'కమర్షియల్',
+        'props.phPlot': 'ప్లాట్ ఫోటో ప్లేస్‌హోల్డర్ (16:10)',
+        'props.phVilla': 'విల్లా ఫోటో ప్లేస్‌హోల్డర్ (16:10)',
+        'props.phComm': 'కమర్షియల్ ఫోటో ప్లేస్‌హోల్డర్ (16:10)',
+        'props.tagPlot': 'ఓపెన్ ప్లాట్',
+        'props.tagVilla': 'విల్లా',
+        'props.tagComm': 'కమర్షియల్',
+        'props.tagSample': 'నమూనా',
+        'props.lblPlotArea': 'ప్లాట్ విస్తీర్ణం',
+        'props.lblBuiltup': 'ప్లాట్ / బిల్ట్-అప్',
+        'props.lblExtent': 'మొత్తం విస్తీర్ణం',
+        'props.lblFacing': 'ఫేసింగ్',
+        'props.lblApproval': 'అనుమతి',
+        'props.lblRoad': 'అప్రోచ్ రోడ్డు',
+        'props.lblConfig': 'కాన్ఫిగరేషన్',
+        'props.lblZoning': 'జోనింగ్',
+        'props.lblFrontage': 'ఫ్రంటేజ్',
+        'props.lblPricing': 'ధర',
+        'props.valPOR': 'అడిగితే తెలుపబడును',
+        'props.c1Loc': 'దివాన్‌చెరువు • NH-16 సమీపంలో',
+        'props.c1Title': 'నివాస ఓపెన్ ప్లాట్ — లేఅవుట్ పేరు',
+        'props.c1Desc': 'మంచి రహదారి సౌకర్యం గల నివాస ప్లాట్ నమూనా. లైవ్ చేసే ముందు లేఅవుట్ వివరాలు, LP నంబర్ మరియు దూరాలను నమోదు చేయండి.',
+        'props.c1Area': '[విస్తీర్ణం] గజాలు',
+        'props.c1Facing': 'తూర్పు / కార్నర్',
+        'props.c1Road': '[వెడల్పు] అడుగుల రోడ్డు',
+        'props.c2Loc': 'బొమ్మూరు • రాజమండ్రి',
+        'props.c2Title': 'ఇండిపెండెంట్ / గేటెడ్ విల్లా — ప్రాజెక్ట్ పేరు',
+        'props.c2Desc': 'ఆధునిక నివాస విల్లా నమూనా. BHK వివరాలు, బిల్ట్-అప్ ఏరియా మరియు హ్యాండోవర్ సమయాన్ని అప్‌డేట్ చేయండి.',
+        'props.c2Area': '[విస్తీర్ణం] చ.అ.',
+        'props.c2Approval': 'మున్సిపల్ / AP RERA*',
+        'props.c2Facing': 'తూర్పు / ఉత్తరం',
+        'props.c3Loc': 'మోరంపూడి / రాజానగరం',
+        'props.c3Title': 'కమర్షియల్ / హైవే ప్లాట్ — సైట్ పేరు',
+        'props.c3Desc': 'హైవే ఫేసింగ్ కమర్షియల్ లేదా గోదాము స్థలం నమూనా. ఫ్రంటేజ్ వెడల్పు, జోనింగ్ మరియు సర్వే వివరాలు అప్‌డేట్ చేయండి.',
+        'props.c3Area': '[విస్తీర్ణం] గజాలు',
+        'props.c3Zoning': 'కమర్షియల్ / మిక్స్‌డ్',
+        'props.c3Approval': 'GUDA / స్థానిక సంస్థ*',
+        'props.c3Front': '[వెడల్పు] అడుగుల మెయిన్ రోడ్',
+        'props.note': '*పైన చూపినవి నమూనా లిస్టింగ్‌లు మాత్రమే — వెబ్‌సైట్‌ను లైవ్ చేసే ముందు ఖచ్చితమైన కొలతలు మరియు అనుమతులు (DTCP, GUDA, మున్సిపల్ లేదా AP RERA) నమోదు చేయండి.',
+
+        'conv.eyebrow': 'కొనుగోలుదారుల సాధనం',
+        'conv.title': 'భూమి కొలతల కాలిక్యులేటర్',
+        'conv.lead': 'చదరపు గజాలు (గజం), సెంట్లు, ఎకరాలు, చదరపు అడుగులు మరియు చదరపు మీటర్ల మధ్య వెంటనే కొలతలను మార్చండి — అదనంగా అంచనా ధరను కూడా తెలుసుకోండి.',
+        'conv.lblValue': 'స్థలం విస్తీర్ణం నమోదు చేయండి',
+        'conv.phValue': 'ఉదా. 200',
+        'conv.lblUnit': 'కొలత ప్రమాణం',
+        'conv.presets': 'సాధారణ కొలతలు:',
+        'conv.p150': '150 గజాలు',
+        'conv.p200': '200 గజాలు',
+        'conv.p300': '300 గజాలు',
+        'conv.p5c': '5 సెంట్లు',
+        'conv.p1a': '1 ఎకరం',
+        'conv.lblRate': 'ఐచ్ఛిక ధర (₹ లలో)',
+        'conv.phRate': 'ఉదా. 25000',
+        'conv.lblRateUnit': 'ధర వర్తింపు',
+        'conv.estLabel': 'అంచనా ప్రాపర్టీ విలువ',
+        'conv.estHint': 'మొత్తం విలువను లెక్కించడానికి ధర నమోదు చేయండి',
+        'conv.formulas': 'ప్రామాణిక కొలతలు: 1 ఎకరం = 100 సెంట్లు = 4,840 గజాలు = 43,560 చ.అ. • 1 సెంటు = 48.4 గజాలు = 435.6 చ.అ. • 1 గజం = 9 చ.అ. ≈ 0.8361 చ.మీ.',
+        'conv.copy': 'కాపీ',
+        'conv.copied': 'కాపీ అయింది!',
+        'conv.reset': 'క్లియర్',
+        'conv.findPlots': 'ఈ కొలతలో ప్లాట్లు అడగండి',
+
+        'unit.sqyd': 'చ. గజాలు (గజం)',
+        'unit.cent': 'సెంట్లు',
+        'unit.acre': 'ఎకరాలు',
+        'unit.sqft': 'చ. అడుగులు',
+        'unit.sqm': 'చ. మీటర్లు',
+        'unit.perSqyd': 'గజానికి',
+        'unit.perCent': 'సెంటుకు',
+        'unit.perAcre': 'ఎకరానికి',
+        'unit.perSqft': 'చ. అడుగుకు',
+
+        'loc.eyebrow': 'ప్రాంతీయ విస్తరణ',
+        'loc.title': 'ప్రధాన అభివృద్ధి ప్రాంతాలు',
+        'loc.lead': 'రాజమండ్రి మరియు తూర్పు గోదావరిలోని ప్రధాన నివాస, వాణిజ్య మరియు హైవే కారిడార్లలో మేము సేవలు అందిస్తున్నాము.',
+        'loc.h1': 'దివాన్‌చెరువు',
+        'loc.h1Sub': 'ప్రధాన నివాస ప్రాంతం',
+        'loc.h2': 'రాజానగరం',
+        'loc.h2Sub': 'అభివృద్ధి కారిడార్',
+        'loc.h3': 'రాజమండ్రి నగరం',
+        'loc.h3Sub': 'పట్టణ ప్రాపర్టీలు',
+        'loc.h4': 'మోరంపూడి',
+        'loc.h4Sub': 'వాణిజ్య కేంద్రం',
+        'loc.h5': 'బొమ్మూరు',
+        'loc.h5Sub': 'విల్లా ప్రాజెక్టులు',
+        'loc.h6': 'కొవ్వూరు',
+        'loc.h6Sub': 'వ్యూహాత్మక ప్లాట్లు',
+
+        'srv.eyebrow': 'మా సేవలు',
+        'srv.title': 'స్పష్టతతో కూడిన సేవలు',
+        'srv.lead': 'మొదటి ఎంపిక నుండి తుది రిజిస్ట్రేషన్ వరకు కొనుగోలుదారులు, పెట్టుబడిదారులు మరియు విక్రయదారులకు పూర్తి సహకారం.',
+        'srv.s1Title': 'చట్టపరమైన పరిశీలన',
+        'srv.s1Desc': 'ఏదైనా ప్రాపర్టీని సూచించే ముందు లింక్ డాక్యుమెంట్లు, EC (ఎన్‌కంబరెన్స్ సర్టిఫికేట్) మరియు వర్తించే AP RERA, DTCP, GUDA లేదా మున్సిపల్ అనుమతుల పరిశీలన.',
+        'srv.s2Title': 'సరైన ధర & పారదర్శక డీల్',
+        'srv.s2Desc': 'విక్రయదారులకు: రాజమండ్రిలోని ఆసక్తి గల కొనుగోలుదారులకు నేరుగా చేరువ, స్థానిక మార్కెట్ ధరల మార్గదర్శనం మరియు సాఫీగా ఒప్పందం పూర్తి చేసే సహకారం.',
+        'srv.s3Title': 'రిజిస్ట్రేషన్ వరకు పూర్తి సహకారం',
+        'srv.s3Desc': 'డీడ్ తయారీ, డాక్యుమెంట్ డ్రాఫ్టింగ్, సబ్-రిజిస్ట్రార్ స్లాట్ బుకింగ్ మరియు రిజిస్ట్రేషన్ రోజు సమన్వయ సహకారం.',
+
+        'cnt.eyebrow': 'సంప్రదించండి',
+        'cnt.title': 'మా కార్యాలయాన్ని సందర్శించండి లేదా కాల్ చేయండి',
+        'cnt.lead': 'సైట్ విజిట్ ఏర్పాటు చేసుకోవడానికి దివాన్‌చెరువులోని మా కార్యాలయానికి రండి లేదా నేరుగా కాల్ చేయండి.',
+        'cnt.addrTitle': 'కార్యాలయ చిరునామా',
+        'cnt.addr': '3-121/5, మధురానగర్, దివాన్‌చెరువు, రాజానగరం, రాజమండ్రి, తూర్పు గోదావరి – 533296',
+        'cnt.mapsLink': 'గూగుల్ మ్యాప్స్‌లో చూడండి',
+        'cnt.phoneTitle': 'ఫోన్ నంబర్లు',
+        'cnt.phoneSub': 'ప్రధాన / వాట్సాప్: +91 70137 95769',
+        'cnt.hoursTitle': 'పని వేళలు',
+        'cnt.hours': 'వారం మొత్తం (7 రోజులు): ఉ. 10:00 – రా. 8:00',
+
+        'form.title': 'ప్రాపర్టీ వివరాలు అడగండి',
+        'form.subtitle': 'మీ అవసరాన్ని నమోదు చేసి వాట్సాప్ ద్వారా మా బృందాన్ని నేరుగా సంప్రదించండి.',
+        'form.lblName': 'మీ పూర్తి పేరు',
+        'form.phName': 'ఉదా. రమేష్ వర్మ',
+        'form.errName': 'దయచేసి మీ పేరును నమోదు చేయండి.',
+        'form.lblPhone': 'మొబైల్ నంబర్ (10 అంకెలు)',
+        'form.phPhone': 'ఉదా. 9876543210',
+        'form.errPhone': 'దయచేసి సరైన 10 అంకెల భారత మొబైల్ నంబర్ నమోదు చేయండి.',
+        'form.lblInterest': 'మీరు ఆసక్తి చూపుతున్నది',
+        'form.optPlot': 'నివాస ఓపెన్ ప్లాట్లు',
+        'form.optComm': 'కమర్షియల్ / ఇండస్ట్రియల్ స్థలాలు',
+        'form.optVilla': 'గేటెడ్ కమ్యూనిటీ విల్లాలు',
+        'form.optSell': 'నా ప్రాపర్టీని అమ్మాలనుకుంటున్నాను',
+        'form.lblLocation': 'ప్రాంతం ఎంపిక',
+        'form.locAny': 'ఏదైనా ప్రాంతం',
+        'form.submit': 'వాట్సాప్‌లో వివరాలు పంపండి',
+        'form.okTitle': 'వాట్సాప్ సందేశం సిద్ధమైంది!',
+        'form.okDesc': 'వాట్సాప్ స్వయంగా తెరవకపోతే, మీ వివరాలు పంపడానికి క్రింది బటన్‌ను నొక్కండి.',
+        'form.okBtn': 'వాట్సాప్ తెరవండి',
+
+        'ftr.copy': 'నియాన్ష్ రియల్ ఎస్టేట్స్. సర్వ హక్కులు ప్రత్యేకించబడినవి.',
+        'ftr.addr': 'దివాన్‌చెరువు, రాజానగరం, రాజమండ్రి, తూర్పు గోదావరి – 533296',
+        'ftr.about': 'మా గురించి',
+        'ftr.plots': 'ప్లాట్లు',
+        'ftr.disclaimer': 'గమనిక: ప్రాపర్టీ లభ్యత, కొలతలు, ధరలు మరియు చట్టపరమైన అనుమతులు (AP RERA, DTCP, GUDA లేదా మున్సిపల్ అనుమతులు) లేఅవుట్‌ను బట్టి మారుతాయి; కొనుగోలుకు ముందు అసలు పత్రాలను స్వయంగా పరిశీలించుకోండి.'
+      };
+
+      const META_TITLE = {
+        en: document.title,
+        te: 'నియాన్ష్ రియల్ ఎస్టేట్స్ | రాజమండ్రిలో ప్లాట్లు & ప్రాపర్టీలు'
+      };
+
+      const enTextCache = new Map();
+      const enPhCache = new Map();
+      const enAriaCache = new Map();
+
+      document.querySelectorAll('[data-i18n]').forEach(function (el) {
+        enTextCache.set(el, el.textContent);
+      });
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+        enPhCache.set(el, el.getAttribute('placeholder') || '');
+      });
+      document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
+        enAriaCache.set(el, el.getAttribute('aria-label') || '');
+      });
+
+      const langButtons = document.querySelectorAll('.lang-btn');
+      let currentLang = 'en';
+
+      // =========================================================
+      // 3. Land Area Converter (exact Sq. Ft base)
+      //    1 Sq. Yd = 9 Sq. Ft | 1 Cent = 435.6 Sq. Ft | 1 Acre = 43,560 Sq. Ft | 1 Sq. M = 1 / 0.09290304 Sq. Ft
+      // =========================================================
+      const TO_SQFT = {
+        sqyd: 9,
+        cent: 435.6,
+        acre: 43560,
+        sqft: 1,
+        sqm: 1 / 0.09290304
+      };
+
+      const convValueEl = document.getElementById('conv-value');
+      const convUnitEl = document.getElementById('conv-unit');
+      const convRateEl = document.getElementById('conv-rate');
+      const convRateUnitEl = document.getElementById('conv-rate-unit');
+      const convPriceMainEl = document.getElementById('conv-price-main');
+      const convPriceSubEl = document.getElementById('conv-price-sub');
+      const convWaLink = document.getElementById('conv-wa-link');
+      const convCopyBtn = document.getElementById('conv-copy');
+      const convCopyLabel = document.getElementById('conv-copy-label');
+      const convResetBtn = document.getElementById('conv-reset');
+      const unitCards = document.querySelectorAll('[data-unit-card]');
+      const presetChips = document.querySelectorAll('.preset-chip');
+
+      const outEls = {
+        sqyd: document.getElementById('out-sqyd'),
+        cent: document.getElementById('out-cent'),
+        acre: document.getElementById('out-acre'),
+        sqft: document.getElementById('out-sqft'),
+        sqm: document.getElementById('out-sqm')
+      };
+
+      const numFmtCache = new Map();
+      function formatArea(value) {
+        if (!Number.isFinite(value) || value === 0) return '0';
+        const abs = Math.abs(value);
+        let maxFrac = 3;
+        if (abs >= 1000) maxFrac = 2;
+        else if (abs < 0.01) maxFrac = 6;
+        else if (abs < 1) maxFrac = 5;
+
+        if (!numFmtCache.has(maxFrac)) {
+          numFmtCache.set(maxFrac, new Intl.NumberFormat('en-IN', {
+            minimumFractionDigits: 0,
+            maximumFractionDigits: maxFrac
+          }));
+        }
+        return numFmtCache.get(maxFrac).format(value);
+      }
+
+      const inrExactFmt = new Intl.NumberFormat('en-IN', {
+        style: 'currency',
+        currency: 'INR',
+        maximumFractionDigits: 0
+      });
+
+      function formatIndianShort(amount) {
+        if (amount >= 1e7) {
+          const val = (amount / 1e7).toFixed(2).replace(/\.?0+$/, '');
+          return '\u20B9' + val + (currentLang === 'te' ? ' కోట్లు' : ' Cr');
+        }
+        if (amount >= 1e5) {
+          const val = (amount / 1e5).toFixed(2).replace(/\.?0+$/, '');
+          return '\u20B9' + val + (currentLang === 'te' ? ' లక్షలు' : ' Lakhs');
+        }
+        return inrExactFmt.format(amount);
+      }
+
+      function unitLabel(code) {
+        const key = 'unit.' + code;
+        if (currentLang === 'te' && TE[key]) return TE[key];
+        const fallback = {
+          sqyd: 'Sq. Yards (Gajam)',
+          cent: 'Cents',
+          acre: 'Acres',
+          sqft: 'Sq. Feet',
+          sqm: 'Sq. Meters'
+        };
+        return fallback[code] || code;
+      }
+
+      function renderConverter() {
+        if (!convValueEl || !convUnitEl) return;
+
+        const rawVal = parseFloat(convValueEl.value);
+        const srcUnit = convUnitEl.value;
+        const safeVal = Number.isFinite(rawVal) && rawVal > 0 ? rawVal : 0;
+        const sqft = safeVal * TO_SQFT[srcUnit];
+
+        Object.keys(outEls).forEach(function (unit) {
+          if (outEls[unit]) {
+            outEls[unit].textContent = formatArea(sqft / TO_SQFT[unit]);
+          }
+        });
+
+        unitCards.forEach(function (card) {
+          card.classList.toggle('is-source', card.getAttribute('data-unit-card') === srcUnit);
+        });
+
+        // Optional price estimator
+        const rawRate = convRateEl ? parseFloat(convRateEl.value) : NaN;
+        const rateUnit = convRateUnitEl ? convRateUnitEl.value : 'sqyd';
+        const validRate = Number.isFinite(rawRate) && rawRate > 0 && safeVal > 0;
+
+        if (convPriceMainEl && convPriceSubEl) {
+          if (validRate) {
+            const total = (sqft / TO_SQFT[rateUnit]) * rawRate;
+            convPriceMainEl.textContent = formatIndianShort(total);
+            convPriceSubEl.textContent = inrExactFmt.format(Math.round(total));
+          } else {
+            convPriceMainEl.textContent = '\u2014';
+            convPriceSubEl.textContent = currentLang === 'te'
+              ? TE['conv.estHint']
+              : 'Enter a rate to estimate total cost';
+          }
+        }
+
+        // Dynamic WhatsApp CTA prefill
+        if (convWaLink) {
+          let waText;
+          if (safeVal > 0) {
+            waText = currentLang === 'te'
+              ? 'నమస్కారం నియాన్ష్ రియల్ ఎస్టేట్స్, నేను సుమారు ' + formatArea(safeVal) + ' ' + unitLabel(srcUnit) + ' (' + formatArea(sqft / TO_SQFT.sqyd) + ' గజాలు / ' + formatArea(sqft / TO_SQFT.cent) + ' సెంట్లు) విస్తీర్ణం గల స్థలం కోసం చూస్తున్నాను. దయచేసి అందుబాటులో ఉన్న వివరాలు పంపండి.'
+              : 'Hello Niyansh Real Estates, I am looking for a property around ' + formatArea(safeVal) + ' ' + unitLabel(srcUnit) + ' (' + formatArea(sqft / TO_SQFT.sqyd) + ' Sq. Yds / ' + formatArea(sqft / TO_SQFT.cent) + ' Cents) in Rajahmundry. Please share available options.';
+          } else {
+            waText = currentLang === 'te'
+              ? 'నమస్కారం నియాన్ష్ రియల్ ఎస్టేట్స్, రాజమండ్రిలో అందుబాటులో ఉన్న ప్రాపర్టీల వివరాలు కావాలి.'
+              : 'Hello Niyansh Real Estates, I am interested in properties in Rajahmundry.';
+          }
+          convWaLink.setAttribute('href', 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(waText));
+        }
+      }
+
+      if (convValueEl) convValueEl.addEventListener('input', renderConverter);
+      if (convUnitEl) convUnitEl.addEventListener('change', renderConverter);
+      if (convRateEl) convRateEl.addEventListener('input', renderConverter);
+      if (convRateUnitEl) convRateUnitEl.addEventListener('change', renderConverter);
+
+      presetChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          if (!convValueEl || !convUnitEl) return;
+          convValueEl.value = chip.getAttribute('data-preset-val') || '200';
+          convUnitEl.value = chip.getAttribute('data-preset-unit') || 'sqyd';
+          renderConverter();
+        });
+      });
+
+      if (convResetBtn) {
+        convResetBtn.addEventListener('click', function () {
+          if (convValueEl) convValueEl.value = '';
+          if (convRateEl) convRateEl.value = '';
+          if (convUnitEl) convUnitEl.value = 'sqyd';
+          renderConverter();
+          if (convValueEl) convValueEl.focus();
+        });
+      }
+
+      let copyTimer = null;
+      if (convCopyBtn && convCopyLabel) {
+        convCopyBtn.addEventListener('click', function () {
+          const lines = [
+            (currentLang === 'te' ? 'భూమి కొలతల వివరాలు:' : 'Land Area Conversion:'),
+            unitLabel('sqyd') + ': ' + (outEls.sqyd ? outEls.sqyd.textContent : '0'),
+            unitLabel('cent') + ': ' + (outEls.cent ? outEls.cent.textContent : '0'),
+            unitLabel('acre') + ': ' + (outEls.acre ? outEls.acre.textContent : '0'),
+            unitLabel('sqft') + ': ' + (outEls.sqft ? outEls.sqft.textContent : '0'),
+            unitLabel('sqm') + ': ' + (outEls.sqm ? outEls.sqm.textContent : '0')
+          ];
+          if (convPriceMainEl && convPriceMainEl.textContent !== '\u2014') {
+            lines.push((currentLang === 'te' ? 'అంచనా విలువ: ' : 'Estimated Value: ') + convPriceMainEl.textContent + ' (' + convPriceSubEl.textContent + ')');
+          }
+          const summary = lines.join('\n');
+
+          function showCopied() {
+            convCopyLabel.textContent = currentLang === 'te' ? TE['conv.copied'] : 'Copied!';
+            clearTimeout(copyTimer);
+            copyTimer = setTimeout(function () {
+              convCopyLabel.textContent = currentLang === 'te' ? TE['conv.copy'] : 'Copy';
+            }, 1800);
+          }
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(summary).then(showCopied).catch(function () {});
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = summary;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+              document.execCommand('copy');
+              showCopied();
+            } catch (e) {}
+            document.body.removeChild(ta);
+          }
+        });
+      }
+
+      // =========================================================
+      // 4. Language Switcher Logic (persists in localStorage safely)
+      // =========================================================
+      function setStaticWaLinks(lang) {
+        const text = lang === 'te'
+          ? 'నమస్కారం నియాన్ష్ రియల్ ఎస్టేట్స్, రాజమండ్రిలోని ప్రాపర్టీల గురించి నాకు ఆసక్తి ఉంది.'
+          : 'Hello Niyansh Real Estates, I am interested in properties in Rajahmundry.';
+        const url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text);
+        ['header-wa-link', 'mobile-wa-link', 'fab-wa-link'].forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el) el.setAttribute('href', url);
+        });
+      }
+
+      function applyLanguage(lang, savePref) {
+        currentLang = lang === 'te' ? 'te' : 'en';
+        document.documentElement.lang = currentLang;
+        document.title = META_TITLE[currentLang];
+
+        enTextCache.forEach(function (enVal, el) {
+          const key = el.getAttribute('data-i18n');
+          el.textContent = currentLang === 'te' && TE[key] ? TE[key] : enVal;
+        });
+
+        enPhCache.forEach(function (enVal, el) {
+          const key = el.getAttribute('data-i18n-placeholder');
+          el.setAttribute('placeholder', currentLang === 'te' && TE[key] ? TE[key] : enVal);
+        });
+
+        enAriaCache.forEach(function (enVal, el) {
+          const key = el.getAttribute('data-i18n-aria');
+          el.setAttribute('aria-label', currentLang === 'te' && TE[key] ? TE[key] : enVal);
+        });
+
+        langButtons.forEach(function (btn) {
+          const active = btn.getAttribute('data-lang') === currentLang;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-pressed', String(active));
+        });
+
+        setStaticWaLinks(currentLang);
+        renderConverter();
+
+        if (savePref) {
+          try {
+            localStorage.setItem('niyansh_lang', currentLang);
+          } catch (e) {}
+        }
+      }
+
+      langButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLanguage(btn.getAttribute('data-lang'), true);
+        });
+      });
+
+      // Load saved preference or default to English
+      let savedLang = 'en';
+      try {
+        savedLang = localStorage.getItem('niyansh_lang') || 'en';
+      } catch (e) {}
+      applyLanguage(savedLang, false);
+
+      // =========================================================
+      // 5. Mobile navigation toggle
+      // =========================================================
       const menuToggle = document.getElementById('menu-toggle');
       const mobileMenu = document.getElementById('mobile-menu');
-      const menuIcon = document.getElementById('menu-icon');
+      const menuIconUse = document.getElementById('menu-icon-use');
       const mobileLinks = document.querySelectorAll('.mobile-nav-link');
 
       function setMenuOpen(isOpen) {
-        if (!menuToggle || !mobileMenu || !menuIcon) return;
+        if (!menuToggle || !mobileMenu || !menuIconUse) return;
         mobileMenu.classList.toggle('hidden', !isOpen);
         menuToggle.setAttribute('aria-expanded', String(isOpen));
-        menuIcon.classList.toggle('fa-bars', !isOpen);
-        menuIcon.classList.toggle('fa-xmark', isOpen);
+        menuIconUse.setAttribute('href', isOpen ? '#i-xmark' : '#i-bars');
       }
 
       if (menuToggle && mobileMenu) {
         menuToggle.addEventListener('click', function () {
-          const isCurrentlyHidden = mobileMenu.classList.contains('hidden');
-          setMenuOpen(isCurrentlyHidden);
+          setMenuOpen(mobileMenu.classList.contains('hidden'));
         });
 
         mobileLinks.forEach(function (link) {
@@ -723,9 +2887,17 @@
             menuToggle.focus();
           }
         });
+
+        window.addEventListener('resize', function () {
+          if (window.innerWidth >= 1024 && !mobileMenu.classList.contains('hidden')) {
+            setMenuOpen(false);
+          }
+        });
       }
 
-      // 3. Featured property category filtering
+      // =========================================================
+      // 6. Featured property category filtering
+      // =========================================================
       const filterButtons = document.querySelectorAll('.filter-btn');
       const propertyCards = document.querySelectorAll('.property-card');
 
@@ -736,23 +2908,19 @@
           filterButtons.forEach(function (otherBtn) {
             const active = otherBtn === btn;
             otherBtn.setAttribute('aria-pressed', String(active));
-            otherBtn.classList.toggle('bg-amber-500', active);
-            otherBtn.classList.toggle('text-slate-950', active);
-            otherBtn.classList.toggle('border-amber-500', active);
-            otherBtn.classList.toggle('bg-slate-900', !active);
-            otherBtn.classList.toggle('text-slate-300', !active);
-            otherBtn.classList.toggle('border-slate-700', !active);
+            otherBtn.classList.toggle('is-active', active);
           });
 
           propertyCards.forEach(function (card) {
             const category = card.getAttribute('data-category');
-            const show = selected === 'all' || category === selected;
-            card.classList.toggle('hidden', !show);
+            card.classList.toggle('hidden', !(selected === 'all' || category === selected));
           });
         });
       });
 
-      // 4. Accessible WhatsApp enquiry form with Indian mobile normalization + fallback link
+      // =========================================================
+      // 7. Accessible WhatsApp enquiry form with Indian mobile normalization
+      // =========================================================
       const form = document.getElementById('enquiry-form');
       if (form) {
         const nameInput = document.getElementById('lead-name');
@@ -779,8 +2947,12 @@
 
           const name = nameInput.value.trim();
           const cleanedPhone = normalizeIndianMobile(phoneInput.value.trim());
-          const interest = interestSelect.value;
-          const location = locationSelect.value;
+          const interestText = currentLang === 'te' && interestSelect.selectedOptions[0]
+            ? interestSelect.selectedOptions[0].textContent
+            : interestSelect.value;
+          const locationText = currentLang === 'te' && locationSelect.selectedOptions[0]
+            ? locationSelect.selectedOptions[0].textContent
+            : locationSelect.value;
 
           let valid = true;
 
@@ -806,13 +2978,17 @@
 
           if (!valid) return;
 
-          const message =
-            'Hi Niyansh Real Estates, my name is ' + name +
-            '. I am interested in ' + interest +
-            ' (Preferred area: ' + location +
-            '). Please call me at +91 ' + cleanedPhone + '.';
+          const message = currentLang === 'te'
+            ? 'నమస్కారం నియాన్ష్ రియల్ ఎస్టేట్స్, నా పేరు ' + name +
+              '. నేను ' + interestText +
+              ' (ప్రాంతం: ' + locationText +
+              ') గురించి తెలుసుకోవాలనుకుంటున్నాను. దయచేసి నాకు +91 ' + cleanedPhone + ' నంబర్‌కు కాల్ చేయండి.'
+            : 'Hi Niyansh Real Estates, my name is ' + name +
+              '. I am interested in ' + interestText +
+              ' (Preferred area: ' + locationText +
+              '). Please call me at +91 ' + cleanedPhone + '.';
 
-          const waUrl = 'https://wa.me/917013795769?text=' + encodeURIComponent(message);
+          const waUrl = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(message);
 
           fallbackLink.setAttribute('href', waUrl);
           successBox.classList.remove('hidden');
